@@ -348,6 +348,14 @@ a.work:hover .go { background: var(--ink); color: #fff; }
     .cta-wrap { padding: 84px 18px 70px; }
     .steps li { grid-template-columns: 36px 1fr; }
 }
+@media (max-width: 380px) {
+    .nav { padding-left: 12px; gap: 6px; }
+    .brand { font-size: .94rem; gap: 6px; }
+    .brand svg { width: 21px; height: 21px; }
+    .nav .btn { padding: 8px 12px; font-size: .8rem; }
+    .nav .btn .arr { display: none; }
+    .nav-right { gap: 2px; }
+}
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
     html { scroll-behavior: auto; }
