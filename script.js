@@ -1,174 +1,88 @@
-/**
- * Mohd Waqar Azim Portfolio - Interactive Features
- * Mouse spotlight effect and scroll-based navigation
- */
+(() => {
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-(function() {
-    'use strict';
-
-    // ========================================
-    // MOUSE SPOTLIGHT EFFECT
-    // ========================================
-    const spotlight = document.getElementById('spotlight');
-    
-    function updateSpotlight(e) {
-        const x = e.clientX;
-        const y = e.clientY;
-        
-        spotlight.style.setProperty('--mouse-x', `${x}px`);
-        spotlight.style.setProperty('--mouse-y', `${y}px`);
-    }
-    
-    // Only enable spotlight on larger screens
-    function initSpotlight() {
-        if (window.innerWidth > 1024) {
-            document.addEventListener('mousemove', updateSpotlight);
-            spotlight.style.display = 'block';
-        } else {
-            document.removeEventListener('mousemove', updateSpotlight);
-            spotlight.style.display = 'none';
-        }
-    }
-    
-    initSpotlight();
-    window.addEventListener('resize', debounce(initSpotlight, 250));
-
-    // ========================================
-    // SCROLL-BASED NAVIGATION HIGHLIGHTING
-    // ========================================
-    const sections = document.querySelectorAll('section[id]');
-    const navLinks = document.querySelectorAll('.nav-link');
-    
-    const observerOptions = {
-        root: null,
-        rootMargin: '-20% 0px -60% 0px',
-        threshold: 0
+    // Nav: shadow on scroll + mobile menu
+    const nav = document.getElementById('nav');
+    const burger = document.getElementById('burger');
+    const onScroll = () => nav.classList.toggle('scrolled', scrollY > 12);
+    addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    const closeMenu = () => {
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
     };
-    
-    const observerCallback = (entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const id = entry.target.getAttribute('id');
-                updateActiveNav(id);
-            }
-        });
-    };
-    
-    const observer = new IntersectionObserver(observerCallback, observerOptions);
-    
-    sections.forEach(section => {
-        observer.observe(section);
+    burger.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        burger.setAttribute('aria-expanded', String(open));
     });
-    
-    function updateActiveNav(activeId) {
-        navLinks.forEach(link => {
-            const href = link.getAttribute('href');
-            if (href === `#${activeId}`) {
-                link.classList.add('active');
-            } else {
-                link.classList.remove('active');
-            }
-        });
+    document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', closeMenu));
+
+    // Hero feed: duplicate each column so the loop is seamless
+    document.querySelectorAll('.feed-col').forEach((col, i) => {
+        const track = document.createElement('div');
+        track.className = 'feed-track';
+        const items = [...col.children];
+        items.forEach(el => track.appendChild(el));
+        items.forEach(el => track.appendChild(el.cloneNode(true)));
+        track.style.animationDuration = (col.dataset.speed || 40) + 's';
+        if (i % 2) track.style.animationDirection = 'reverse';
+        col.appendChild(track);
+    });
+
+    // Buzzbee hive: 52 cells
+    const hive = document.getElementById('hive');
+    if (hive) {
+        const kinds = ['', '', '', 'on', 'amber', 'blue'];
+        for (let i = 0; i < 52; i++) {
+            const c = document.createElement('i');
+            const k = kinds[(i * 7 + 3) % kinds.length];
+            if (k) c.className = k;
+            c.style.animationDelay = ((i * 137) % 2400) + 'ms';
+            hive.appendChild(c);
+        }
     }
 
-    // ========================================
-    // SMOOTH SCROLL FOR NAVIGATION LINKS
-    // ========================================
-    navLinks.forEach(link => {
-        link.addEventListener('click', (e) => {
-            e.preventDefault();
-            const targetId = link.getAttribute('href');
-            const targetElement = document.querySelector(targetId);
-            
-            if (targetElement) {
-                targetElement.scrollIntoView({
-                    behavior: 'smooth',
-                    block: 'start'
-                });
-                
-                // Update URL without page jump
-                history.pushState(null, null, targetId);
-            }
-        });
-    });
-
-    // ========================================
-    // CARD HOVER EFFECT ENHANCEMENT
-    // ========================================
-    const cards = document.querySelectorAll('.experience-card, .project-card');
-    
-    cards.forEach(card => {
-        card.addEventListener('mouseenter', function() {
-            this.style.setProperty('--card-opacity', '1');
-        });
-        
-        card.addEventListener('mouseleave', function() {
-            this.style.setProperty('--card-opacity', '0');
-        });
-    });
-
-    // ========================================
-    // UTILITY FUNCTIONS
-    // ========================================
-    function debounce(func, wait) {
-        let timeout;
-        return function executedFunction(...args) {
-            const later = () => {
-                clearTimeout(timeout);
-                func(...args);
-            };
-            clearTimeout(timeout);
-            timeout = setTimeout(later, wait);
-        };
+    // Reveal on scroll
+    const targets = document.querySelectorAll('.reveal');
+    if (reduce || !('IntersectionObserver' in window)) {
+        targets.forEach(t => t.classList.add('in'));
+    } else {
+        const io = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (!e.isIntersecting) return;
+                const sibs = [...e.target.parentElement.children].filter(c => c.classList.contains('reveal'));
+                e.target.style.transitionDelay = Math.min(sibs.indexOf(e.target), 5) * 70 + 'ms';
+                e.target.classList.add('in');
+                io.unobserve(e.target);
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        targets.forEach(t => io.observe(t));
     }
 
-    // ========================================
-    // PAGE LOAD ANIMATION
-    // ========================================
-    document.addEventListener('DOMContentLoaded', () => {
-        document.body.classList.add('loaded');
-        
-        // Set initial active nav based on URL hash or first section
-        const hash = window.location.hash;
-        if (hash) {
-            updateActiveNav(hash.substring(1));
-        } else {
-            updateActiveNav('about');
-        }
-    });
+    // Agent log: lines appear one at a time when the window scrolls into view
+    const log = document.getElementById('log');
+    if (log && !reduce && 'IntersectionObserver' in window) {
+        const lines = [...log.children];
+        lines.forEach(l => l.classList.add('wait'));
+        new IntersectionObserver((entries, o) => {
+            if (!entries[0].isIntersecting) return;
+            lines.forEach((l, i) => setTimeout(() => l.classList.remove('wait'), 350 + i * 420));
+            o.disconnect();
+        }, { threshold: 0.4 }).observe(log);
+    }
 
-    // ========================================
-    // HANDLE HASH CHANGES
-    // ========================================
-    window.addEventListener('hashchange', () => {
-        const hash = window.location.hash;
-        if (hash) {
-            updateActiveNav(hash.substring(1));
-        }
-    });
-
-    // ========================================
-    // EXTERNAL LINK HANDLING
-    // ========================================
-    const externalLinks = document.querySelectorAll('a[target="_blank"]');
-    
-    externalLinks.forEach(link => {
-        // Ensure security attributes
-        if (!link.hasAttribute('rel')) {
-            link.setAttribute('rel', 'noopener noreferrer');
-        }
-    });
-
-    // ========================================
-    // CONSOLE EASTER EGG
-    // ========================================
-    console.log(
-        '%c👋 Hello, curious developer!',
-        'color: #5eead4; font-size: 20px; font-weight: bold;'
-    );
-    console.log(
-        '%cInterested in working together? Reach out at waqarworks11@gmail.com',
-        'color: #94a3b8; font-size: 14px;'
-    );
-
+    // Copy email
+    const copy = document.getElementById('copy');
+    if (copy) {
+        copy.addEventListener('click', async () => {
+            const label = copy.querySelector('span');
+            try {
+                await navigator.clipboard.writeText(copy.dataset.email);
+                label.textContent = 'Copied';
+            } catch {
+                location.href = 'mailto:' + copy.dataset.email;
+            }
+            setTimeout(() => (label.textContent = 'Copy'), 1800);
+        });
+    }
 })();
