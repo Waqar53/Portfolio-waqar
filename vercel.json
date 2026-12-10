@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "www.waqarworks.co.uk" }],
+      "destination": "https://waqarworks.co.uk/$1",
+      "permanent": true
+    }
+  ]
+}
