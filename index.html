@@ -4,20 +4,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Waqar Azim · AI agents and products, shipped</title>
+    <title>Waqar Azim · AI engineer who ships agents, voice AI and products</title>
     <meta name="description"
-        content="Mohd Waqar Azim builds AI agents, voice AI and full AI products. Cofounder of Postmochi, builder of Already, with merged code in Haystack and Instructor. Available for client work and partnerships.">
+        content="AI engineer building production AI agents, voice AI, data engines and complete AI products for teams in the US, the UK, Europe and Switzerland. Cofounder of Postmochi, builder of Already and a 256-million-record outreach engine, with code merged into Haystack and Instructor.">
     <meta name="author" content="Mohd Waqar Azim">
-    <meta property="og:title" content="Waqar Azim · AI agents and products, shipped">
+    <meta property="og:title" content="Waqar Azim · AI engineer who ships agents, voice AI and products">
     <meta property="og:description"
-        content="Cofounder of Postmochi. Builder of Already. Merged code in Haystack and Instructor. I build AI agents and products for companies.">
+        content="Cofounder of Postmochi. Builder of Already. Code merged into Haystack and Instructor. Working with teams in the US, the UK, Europe and Switzerland.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://waqarworks.co.uk/">
     <link rel="canonical" href="https://waqarworks.co.uk/">
+    <link rel="alternate" hreflang="x-default" href="https://waqarworks.co.uk/">
+    <link rel="alternate" hreflang="en" href="https://waqarworks.co.uk/?lang=en">
+    <link rel="alternate" hreflang="de" href="https://waqarworks.co.uk/?lang=de">
+    <link rel="alternate" hreflang="fr" href="https://waqarworks.co.uk/?lang=fr">
+    <link rel="alternate" hreflang="es" href="https://waqarworks.co.uk/?lang=es">
+    <link rel="alternate" hreflang="it" href="https://waqarworks.co.uk/?lang=it">
+    <link rel="alternate" hreflang="nl" href="https://waqarworks.co.uk/?lang=nl">
+    <link rel="alternate" hreflang="pt" href="https://waqarworks.co.uk/?lang=pt">
+    <link rel="alternate" hreflang="pl" href="https://waqarworks.co.uk/?lang=pl">
+    <link rel="alternate" hreflang="sv" href="https://waqarworks.co.uk/?lang=sv">
     <meta name="twitter:card" content="summary">
     <meta name="theme-color" content="#fafafb">
     <link rel="icon"
         href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230b1124'/%3E%3Cpath d='M7 10l4.5 12L16 12l4.5 10L25 10' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+    <script>
+        /* Pick the page language before anything renders: ?lang= wins, then a saved choice, then the browser. */
+        (function () {
+            var S = ['en', 'de', 'fr', 'es', 'it', 'nl', 'pt', 'pl', 'sv'], d = document.documentElement, l = 'en', src = 'default', ch = false;
+            try { var q = new URLSearchParams(location.search).get('lang'); if (q && S.indexOf(q) > -1) { l = q; src = 'url'; } } catch (e) { }
+            if (src === 'default') { try { var s = localStorage.getItem('lang'); if (s && S.indexOf(s) > -1) { l = s; src = 'saved'; } } catch (e) { } }
+            var n = navigator.languages || [navigator.language || 'en'];
+            for (var i = 0; i < n.length; i++) {
+                var tag = String(n[i]).toLowerCase(), b = tag.split('-')[0];
+                if (S.indexOf(b) > -1) { if (src === 'default') { l = b; src = 'browser'; } if (b === 'de' && /-ch$/.test(tag)) ch = true; break; }
+            }
+            d.classList.add('js');
+            d.setAttribute('data-lang-src', src);
+            window.__lang = l; window.__ch = ch;
+            if (l !== 'en') {
+                d.classList.add('i18n-wait');
+                window.__i18n = fetch('i18n/' + l + '.json').then(function (r) { if (!r.ok) throw r.status; return r.json(); });
+                setTimeout(function () { d.classList.remove('i18n-wait'); }, 2500);
+            }
+        })();
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,32 +57,70 @@
         href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <script>document.documentElement.classList.add('js');</script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mohd Waqar Azim",
+        "alternateName": "Waqar Azim",
+        "url": "https://waqarworks.co.uk/",
+        "jobTitle": "AI Engineer",
+        "email": "mailto:waqarworks11@gmail.com",
+        "sameAs": ["https://github.com/Waqar53", "https://www.linkedin.com/in/mohd-waqar-azim-07b944281/"],
+        "knowsAbout": ["AI agents", "Voice AI", "Large language models", "Retrieval-augmented generation", "Model Context Protocol", "Computer vision", "Haystack", "Instructor"]
+    }
+    </script>
 </head>
 
 <body>
     <a class="skip" href="#main">Skip to content</a>
 
+    <!-- Strings used only by scripts, kept here so they are translated with the page -->
+    <div hidden id="i18n-strings">
+        <span data-i18n="js.copy">Copy</span>
+        <span data-i18n="js.copied">Copied</span>
+        <span data-i18n="js.sites">websites</span>
+        <span data-i18n="js.records">records</span>
+        <span data-i18n="js.toast">Showing this page in {lang}, based on your browser.</span>
+    </div>
+
     <!-- Floating nav -->
     <header class="nav" id="nav">
-        <a class="brand" href="#top" aria-label="Waqar Azim, home">
+        <a class="brand" href="#top" aria-label="Waqar Azim">
             <svg viewBox="0 0 32 32" aria-hidden="true">
                 <path d="M4 9l6 15 6-12 6 12 6-15" fill="none" stroke="currentColor" stroke-width="3.2"
                     stroke-linecap="round" stroke-linejoin="round" />
             </svg>
             <span>Waqar Azim</span>
         </a>
-        <nav class="nav-links" id="navLinks" aria-label="Sections">
-            <a href="#products">Products</a>
-            <a href="#services">Services</a>
-            <a href="#work">Work</a>
-            <a href="#opensource">Open source</a>
-            <a href="#about">About</a>
+        <nav class="nav-links" id="navLinks" aria-label="Sections" data-i18n-aria="aria.sections">
+            <a href="#products" data-i18n="nav.products">Products</a>
+            <a href="#engineering" data-i18n="nav.eng">Engineering</a>
+            <a href="#services" data-i18n="nav.services">Services</a>
+            <a href="#work" data-i18n="nav.work">Work</a>
+            <a href="#opensource" data-i18n="nav.oss">Open source</a>
+            <a href="#about" data-i18n="nav.about">About</a>
+            <a class="menu-cta" href="https://cal.id/mohd" target="_blank" rel="noopener"
+                data-i18n="cta.book">Book a call</a>
         </nav>
         <div class="nav-right">
+            <div class="lang" id="lang">
+                <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false"
+                    aria-controls="langMenu" aria-label="Change language" data-i18n-aria="aria.lang">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7" />
+                        <path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"
+                            fill="none" stroke="currentColor" stroke-width="1.7" />
+                    </svg>
+                    <span id="langCode">EN</span>
+                </button>
+                <ul class="lang-menu" id="langMenu" role="menu" hidden></ul>
+            </div>
             <a class="nav-ghost" href="https://github.com/Waqar53" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn btn-dark" href="https://cal.id/mohd" target="_blank" rel="noopener">Book a call <span class="arr" aria-hidden="true">→</span></a>
-            <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"
+            <a class="btn btn-dark" href="https://cal.id/mohd" target="_blank" rel="noopener"><span
+                    data-i18n="cta.book">Book a call</span> <span class="arr" aria-hidden="true">→</span></a>
+            <button class="burger" id="burger" aria-label="Open menu" data-i18n-aria="aria.menu" aria-expanded="false"
                 aria-controls="navLinks"><span></span><span></span></button>
         </div>
     </header>
@@ -61,20 +131,24 @@
             <div class="hero-grid" aria-hidden="true"></div>
             <div class="wrap hero-inner">
                 <div class="hero-copy">
-                    <p class="status"><span class="dot"></span>Taking on client projects and partnerships</p>
-                    <h1>AI agents.<br>Real products.<br><span class="soft">Shipped, not demoed.</span></h1>
-                    <p class="lede">I'm Waqar. I build AI agents, voice AI and complete AI products for companies
-                        that want something working in weeks. Two of my own are live today.</p>
+                    <p class="status"><span class="dot"></span><span data-i18n="hero.status">Available for client
+                            projects, partnerships and full-time roles</span></p>
+                    <h1 data-i18n="hero.title">AI agents.<br>Real products.<br><span class="soft">Shipped, not
+                            demoed.</span></h1>
+                    <p class="lede" data-i18n="hero.lede">I'm Waqar, an AI engineer. I build AI agents, voice AI, data engines and complete AI products for teams in the US, the UK, Europe and Switzerland. Three of my own systems are running live today.</p>
                     <div class="hero-cta">
-                        <a class="btn btn-dark btn-lg" href="https://cal.id/mohd" target="_blank" rel="noopener">Book a call <span class="arr"
+                        <a class="btn btn-dark btn-lg" href="https://cal.id/mohd" target="_blank" rel="noopener"><span
+                                data-i18n="cta.book">Book a call</span> <span class="arr"
                                 aria-hidden="true">→</span></a>
-                        <a class="btn btn-line btn-lg" href="#products">See what I've built</a>
+                        <a class="btn btn-line btn-lg" href="#products" data-i18n="hero.see">See what I've built</a>
                     </div>
-                    <p class="hint">Pick any slot in your own time zone. You leave with a plan either way.</p>
+                    <p class="hint" data-i18n="hero.hint">Slots are shown in your own time zone.</p>
                     <ul class="proof">
-                        <li><span class="badge b-orange">5</span>PRs merged in Haystack and Instructor</li>
-                        <li><img class="badge" src="logos/postmochi.svg" alt="" width="22" height="22">Cofounder, Postmochi</li>
-                        <li><span class="badge b-green">2</span>Products live</li>
+                        <li><img class="badge" src="logos/merged.svg" alt="" width="22" height="22"><span
+                                data-i18n="hero.p1">Code merged into Haystack and Instructor</span></li>
+                        <li><img class="badge" src="logos/postmochi.svg" alt="" width="22" height="22"><span
+                                data-i18n="hero.p2">Cofounder, Postmochi</span></li>
+                        <li><span class="badge b-green">3</span><span data-i18n="hero.p3">systems running live</span></li>
                     </ul>
                 </div>
 
@@ -82,124 +156,160 @@
                     <div class="feed-col" data-speed="38">
                         <article class="post">
                             <header><img class="av" src="logos/postmochi.svg" alt="" width="34" height="34">
-                                <div><b>Postmochi</b><small>Cofounder · live</small></div><em>Live</em>
+                                <div><b>Postmochi</b><small data-i18n="feed.pm.sub">Cofounder</small></div><em
+                                    data-i18n="tag.live">Live</em>
                             </header>
-                            <p>AI social media manager. Paste a website, get a deck of ready posts every morning.</p>
-                            <footer><span>10 networks</span><span>11 languages</span></footer>
+                            <p data-i18n="feed.pm.p">AI social media manager. Paste a website, get a deck of ready
+                                posts every morning.</p>
+                            <footer><span data-i18n="feed.pm.f1">10 networks</span><span data-i18n="feed.pm.f2">11
+                                    languages</span></footer>
                         </article>
                         <article class="post">
                             <header><img class="av" src="logos/merged.svg" alt="" width="34" height="34">
-                                <div><b>deepset-ai/haystack</b><small>Pull request #10639</small></div>
-                                <em class="m">Merged</em>
+                                <div><b>deepset-ai/haystack</b><small data-i18n="feed.hs.sub">Pull request
+                                        #10639</small></div><em class="m" data-i18n="tag.merged">Merged</em>
                             </header>
-                            <p>Agent.run_async now raises errors with agent context and resumable snapshots.</p>
-                            <footer><span>Shipped in v2.26.0</span></footer>
+                            <p data-i18n="feed.hs.p">Async agent errors now carry the agent's context and a resumable
+                                snapshot.</p>
+                            <footer><span data-i18n="feed.hs.f1">Shipped in v2.26.0</span></footer>
                         </article>
                         <article class="post">
                             <header><img class="av" src="logos/already.svg" alt="" width="34" height="34">
-                                <div><b>Already</b><small>AI receptionist</small></div><em>Live</em>
+                                <div><b>Already</b><small data-i18n="feed.al.sub">AI receptionist</small></div><em
+                                    data-i18n="tag.live">Live</em>
                             </header>
-                            <p>Answers the phone 24/7, books appointments and texts the owner when it's urgent.</p>
-                            <footer><span>Learns a business in ~30 s</span></footer>
+                            <p data-i18n="feed.al.p">Answers every call 24/7, books appointments and texts the owner
+                                when it's urgent.</p>
+                            <footer><span data-i18n="feed.al.f1">Starts replying in ~350 ms</span></footer>
                         </article>
                         <article class="post">
                             <header><img class="av" src="logos/emma.svg" alt="" width="34" height="34">
-                                <div><b>EMMA</b><small>NHS GP reception agent</small></div><em class="g">Built</em>
+                                <div><b>EMMA</b><small data-i18n="feed.em.sub">NHS GP reception agent</small></div><em
+                                    class="g" data-i18n="tag.built">Built</em>
                             </header>
-                            <p>ReAct agent with 18 tools and clinical triage. Response time cut from 62 s to 1.3 s.</p>
-                            <footer><span>18 tools</span><span>48× faster</span></footer>
+                            <p data-i18n="feed.em.p">ReAct agent with 18 tools, clinical triage and a 999 emergency
+                                protocol.</p>
+                            <footer><span data-i18n="feed.em.f1">Replies cut from 62 s to 1.3 s</span></footer>
                         </article>
                     </div>
                     <div class="feed-col" data-speed="46">
                         <article class="post">
                             <header><img class="av" src="logos/buzzbee.svg" alt="" width="34" height="34">
-                                <div><b>Buzzbee</b><small>AI social team</small></div><em class="g">In build</em>
+                                <div><b>Buzzbee</b><small data-i18n="feed.bz.sub">AI social media team</small></div><em
+                                    class="g" data-i18n="tag.inbuild">In build</em>
                             </header>
-                            <p>52 agents in 8 modules research, plan, write and design, with a human approving.</p>
-                            <footer><span>52 agents</span><span>3D product films</span></footer>
+                            <p data-i18n="feed.bz.p">52 agents research, plan, write and design, with a human
+                                approving every post.</p>
+                            <footer><span data-i18n="feed.bz.f1">52 agents</span><span data-i18n="feed.bz.f2">3D
+                                    product films</span></footer>
                         </article>
                         <article class="post">
                             <header><img class="av" src="logos/picklabel.svg" alt="" width="34" height="34">
-                                <div><b>PickLabel</b><small>Robotics vision</small></div><em>Demo live</em>
+                                <div><b>PickLabel</b><small data-i18n="feed.pk.sub">Robotics vision</small></div><em
+                                    data-i18n="tag.demolive">Demo live</em>
                             </header>
-                            <p>Turns every pick a sorting robot makes into a free segmentation training label.</p>
-                            <footer><span>0.8 s per pick on CPU</span></footer>
+                            <p data-i18n="feed.pk.p">Turns every pick a sorting robot makes into a free segmentation
+                                training label.</p>
+                            <footer><span data-i18n="feed.pk.f1">0.8 s per pick on CPU</span></footer>
                         </article>
                         <article class="post">
                             <header><img class="av" src="logos/merged.svg" alt="" width="34" height="34">
-                                <div><b>567-labs/instructor</b><small>4 pull requests</small></div>
-                                <em class="m">Merged</em>
+                                <div><b>567-labs/instructor</b><small data-i18n="feed.in.sub">4 pull requests</small>
+                                </div><em class="m" data-i18n="tag.merged">Merged</em>
                             </header>
-                            <p>GenAI and Responses tool modes, a CLI flag, prompt cleanup and dependency fixes.</p>
-                            <footer><span>Shipped in v1.15.0</span></footer>
+                            <p data-i18n="feed.in.p">New tool modes, a CLI flag, prompt cleanup and dependency fixes.
+                            </p>
+                            <footer><span data-i18n="feed.in.f1">10M+ downloads a month</span></footer>
+                        </article>
+                        <article class="post">
+                            <header><img class="av" src="logos/outreach.svg" alt="" width="34" height="34">
+                                <div><b>Outreach Engine</b><small data-i18n="feed.oe.sub">Growth engine + CRM</small></div><em
+                                    data-i18n="tag.running">Running 24/7</em>
+                            </header>
+                            <p data-i18n="feed.oe.p">Screens companies, builds each one a new website, runs the outreach and tracks every deal.</p>
+                            <footer><span data-i18n="feed.oe.f1">4.1M companies screened</span><span data-i18n="feed.oe.f2">6,753 sites built</span></footer>
                         </article>
                         <article class="post">
                             <header><img class="av" src="logos/launchfilm.svg" alt="" width="34" height="34">
-                                <div><b>Launch film engine</b><small>Client work</small></div><em class="g">Built</em>
+                                <div><b data-i18n="feed.lf.title">Launch film engine</b><small
+                                        data-i18n="feed.lf.sub">Client work</small></div><em class="g"
+                                    data-i18n="tag.built">Built</em>
                             </header>
-                            <p>A URL goes in. A multi-agent pipeline writes, voices and renders a launch film.</p>
-                            <footer><span>URL in, MP4 out</span></footer>
+                            <p data-i18n="feed.lf.p">A URL goes in. Agents write, voice and render a finished launch
+                                film.</p>
+                            <footer><span data-i18n="feed.lf.f1">URL in, MP4 out</span></footer>
                         </article>
                     </div>
                 </div>
             </div>
+
             <div class="wrap logos-row">
-                <p>Products and systems I've built</p>
+                <p data-i18n="logos.title">Products and systems I've built</p>
                 <ul>
                     <li><img src="logos/postmochi.svg" alt="" width="30" height="30">Postmochi</li>
                     <li><img src="logos/already.svg" alt="" width="30" height="30">Already</li>
+                    <li><img src="logos/outreach.svg" alt="" width="30" height="30">Outreach Engine</li>
                     <li><img src="logos/buzzbee.svg" alt="" width="30" height="30">Buzzbee</li>
                     <li><img src="logos/emma.svg" alt="" width="30" height="30">EMMA</li>
                     <li><img src="logos/picklabel.svg" alt="" width="30" height="30">PickLabel</li>
-                    <li><img src="logos/launchfilm.svg" alt="" width="30" height="30">Launch Film</li>
+                    <li><img src="logos/launchfilm.svg" alt="" width="30" height="30"><span
+                            data-i18n="logos.lf">Launch Film</span></li>
                 </ul>
             </div>
         </section>
 
-        <!-- How I work (dark) -->
-        <section class="dark" id="how">
-            <div class="wrap split">
-                <div>
-                    <p class="eyebrow">How it works</p>
-                    <h2>Your idea in.<br>Working product out.</h2>
-                    <ol class="steps">
-                        <li class="reveal"><span>01</span>
-                            <div>
-                                <h3>I learn your business</h3>
-                                <p>One call. I map the workflow, the data you already have and the one result that
-                                    would make this worth paying for.</p>
-                            </div>
-                        </li>
-                        <li class="reveal"><span>02</span>
-                            <div>
-                                <h3>I build it end to end</h3>
-                                <p>Agents, backend, interface and deployment. You get a working link in the first
-                                    week, not a slide deck.</p>
-                            </div>
-                        </li>
-                        <li class="reveal"><span>03</span>
-                            <div>
-                                <h3>It runs, and I keep it running</h3>
-                                <p>Guardrails, tests, cost tracking and a human approval step wherever a mistake
-                                    would be expensive.</p>
-                            </div>
-                        </li>
-                    </ol>
-                    <a class="btn btn-light btn-lg" href="https://cal.id/mohd" target="_blank" rel="noopener">Book a call <span class="arr"
-                            aria-hidden="true">→</span></a>
-                </div>
-                <div class="window reveal" aria-hidden="true">
-                    <div class="window-bar"><i></i><i></i><i></i><span>agent run · your-company.com</span></div>
-                    <div class="log" id="log">
-                        <p><b class="ok">✓</b> Read the website and 14 pages of docs</p>
-                        <p><b class="ok">✓</b> Built the knowledge base</p>
-                        <p><b class="ok">✓</b> Tool: check_calendar → 3 free slots</p>
-                        <p><b class="ok">✓</b> Tool: book_appointment → confirmed</p>
-                        <p><b class="ok">✓</b> Guardrail: urgent case, texted the owner</p>
-                        <p><b class="ok">✓</b> Judge model scored the answer 9/10</p>
-                        <p><b class="run">●</b> Waiting for your approval<span class="caret"></span></p>
+        <!-- By the numbers -->
+        <section class="dark numbers" id="numbers">
+            <div class="wrap">
+                <p class="eyebrow" data-i18n="num.eyebrow">By the numbers</p>
+                <h2 data-i18n="num.title">Proof, not promises.</h2>
+                <p class="sub" data-i18n="num.sub">Every figure below comes from shipped work you can check: public
+                    repositories, package statistics and measured runs.</p>
+                <div class="stat-grid">
+                    <div class="stat reveal">
+                        <div class="n"><span class="count" data-to="256">256</span>M</div>
+                        <p data-i18n="num.7.l">business records in my world company database, from 20 sources across 262 countries and territories</p>
+                        <small data-i18n="num.7.s">Outreach Engine · data layer</small>
                     </div>
-                    <div class="window-foot"><span>tokens 4,812</span><span>cost $0.003</span><span>1.3 s</span>
+                    <div class="stat reveal">
+                        <div class="n"><span class="count" data-to="41">41</span>k+</div>
+                        <p data-i18n="num.1.l">GitHub stars on the open-source frameworks my code is merged into</p>
+                        <small data-i18n="num.1.s">Haystack 27k · Instructor 14k</small>
+                    </div>
+                    <div class="stat reveal">
+                        <div class="n"><span class="count" data-to="11">11</span>M+</div>
+                        <p data-i18n="num.2.l">monthly downloads of the libraries that ship my code</p>
+                        <small data-i18n="num.2.s">PyPI, last 30 days</small>
+                    </div>
+                    <div class="stat reveal">
+                        <div class="n"><span class="count" data-to="4.1" data-dec="1">4.1</span>M</div>
+                        <p data-i18n="num.8.l">UK companies screened and qualified by my outreach engine</p>
+                        <small data-i18n="num.8.s">Companies House register</small>
+                    </div>
+                    <div class="stat reveal">
+                        <div class="n"><span class="count" data-to="6753">6,753</span></div>
+                        <p data-i18n="num.9.l">websites generated automatically, one for every prospect, before the first email</p>
+                        <small data-i18n="num.9.s">Outreach Engine · builder</small>
+                    </div>
+                    <div class="stat reveal">
+                        <div class="n">~<span class="count" data-to="350">350</span><span class="unit">ms</span></div>
+                        <p data-i18n="num.3.l">median time for my voice agent to start replying on a live call</p>
+                        <small data-i18n="num.3.s">Already voice engine</small>
+                    </div>
+                    <div class="stat reveal">
+                        <div class="n"><span class="count" data-to="48">48</span>×</div>
+                        <p data-i18n="num.4.l">faster agent replies on EMMA, cut from 62 s to 1.3 s</p>
+                        <small data-i18n="num.4.s">EMMA, NHS GP receptionist</small>
+                    </div>
+                    <div class="stat reveal">
+                        <div class="n"><span class="count" data-to="52">52</span></div>
+                        <p data-i18n="num.5.l">AI agents coordinated inside one product</p>
+                        <small data-i18n="num.5.s">Buzzbee</small>
+                    </div>
+                    <div class="stat reveal">
+                        <div class="n"><span class="count" data-to="8">8</span><span class="unit" data-i18n="num.weeks">weeks</span></div>
+                        <p data-i18n="num.6.l">from idea to a live product, with publishing approved by Meta, TikTok, YouTube, Pinterest and Threads</p>
+                        <small data-i18n="num.6.s">Postmochi</small>
                     </div>
                 </div>
             </div>
@@ -208,32 +318,37 @@
         <!-- Products -->
         <section class="sec" id="products">
             <div class="wrap">
-                <p class="eyebrow">Startups and products</p>
-                <h2>Things I've put in front of real users.</h2>
-                <p class="sub">Not class projects. Products with a domain, a login and people on the other end.</p>
+                <p class="eyebrow" data-i18n="prod.eyebrow">Startups and products</p>
+                <h2 data-i18n="prod.title">Things I've put in front of real users.</h2>
+                <p class="sub" data-i18n="prod.sub">Not class projects. Products with a domain, a login and people on
+                    the other end.</p>
 
                 <article class="feature reveal">
                     <div class="feature-copy">
-                        <p class="tag"><span class="live"></span>Live · Cofounder</p>
-                        <h3 class="with-logo"><img src="logos/postmochi.svg" alt="" width="52" height="52">Postmochi</h3>
-                        <p class="big">An AI social media manager for small brands and agencies. A scheduler and
-                            an AI studio in one.</p>
+                        <p class="tag"><span class="live"></span><span data-i18n="prod.pm.tag">Live ·
+                                Cofounder</span></p>
+                        <h3 class="with-logo"><img src="logos/postmochi.svg" alt="" width="52"
+                                height="52">Postmochi</h3>
+                        <p class="big" data-i18n="prod.pm.big">An AI social media manager for small brands and
+                            agencies: a scheduler and an AI studio in one.</p>
                         <ul class="ticks">
-                            <li>Paste a website and it learns the brand and its competitors, ads included.</li>
-                            <li>Every morning: a deck of ready posts. Swipe to keep or skip, and it schedules
-                                them.</li>
-                            <li>An agent answers comments and DMs in the brand's voice and puts buyers on a lead
-                                board.</li>
-                            <li>An MCP server and API, so ChatGPT, Claude or your own agents can run it.</li>
+                            <li data-i18n="prod.pm.t1">Paste a website and it learns the brand and its competitors,
+                                including the ads they run.</li>
+                            <li data-i18n="prod.pm.t2">Every morning: a deck of ready posts. Swipe to keep or skip, and
+                                it schedules them at the best times.</li>
+                            <li data-i18n="prod.pm.t3">The Mochi agent answers comments and DMs in the brand's voice and
+                                puts buyers on a lead board.</li>
+                            <li data-i18n="prod.pm.t4">An MCP server and API, so ChatGPT, Claude or your own agents can
+                                run it.</li>
                         </ul>
                         <dl class="stats">
-                            <div><dt>10</dt><dd>social networks</dd></div>
-                            <div><dt>11</dt><dd>languages</dd></div>
-                            <div><dt>8 wks</dt><dd>idea to live product</dd></div>
+                            <div><dt>10</dt><dd data-i18n="prod.pm.s1">social networks</dd></div>
+                            <div><dt>11</dt><dd data-i18n="prod.pm.s2">languages</dd></div>
+                            <div><dt>8</dt><dd data-i18n="prod.pm.s3">weeks from idea to live product</dd></div>
                         </dl>
-                        <p class="fine">Publishing apps approved by Meta, TikTok, YouTube, Pinterest and Threads.
-                            Part of NVIDIA Inception. I lead sales and the AI agents; my cofounder Divyanshu Patel
-                            leads engineering.</p>
+                        <p class="hood"><span data-i18n="prod.hood">Under the hood</span><code>Cloudflare Workers · D1 ·
+                                R2 · Queues · React · Astro · MCP</code></p>
+                        <p class="fine" data-i18n="prod.pm.fine">Publishing apps approved by Meta, TikTok, YouTube, Pinterest and Threads. Part of NVIDIA Inception. I led product development, the AI agents, and the content engine and growth funnel; my cofounder Divyanshu Patel leads core platform engineering.</p>
                         <a class="link" href="https://postmochi.com" target="_blank" rel="noopener">postmochi.com
                             <span aria-hidden="true">↗</span></a>
                     </div>
@@ -241,11 +356,11 @@
                         <div class="card c3"></div>
                         <div class="card c2"></div>
                         <div class="card c1">
-                            <div class="card-top"><i></i><b>Today's pick · 1 of 7</b></div>
+                            <div class="card-top"><i></i><b data-i18n="mock.pick">Today's pick · 1 of 7</b></div>
                             <div class="card-img"></div>
-                            <p>New in store this week. Three colours, one small batch.</p>
-                            <div class="card-act"><span class="skip-b">Skip</span><span class="keep-b">Keep</span>
-                            </div>
+                            <p data-i18n="mock.post">New in store this week. Three colours, one small batch.</p>
+                            <div class="card-act"><span class="skip-b" data-i18n="mock.skip">Skip</span><span
+                                    class="keep-b" data-i18n="mock.keep">Keep</span></div>
                         </div>
                         <div class="nets"><span>IG</span><span>TT</span><span>YT</span><span>in</span><span>X</span><span>+5</span>
                         </div>
@@ -254,114 +369,745 @@
 
                 <article class="feature flip reveal">
                     <div class="feature-copy">
-                        <p class="tag"><span class="live"></span>Live · Built by me</p>
+                        <p class="tag"><span class="live"></span><span data-i18n="prod.al.tag">Live · Built by
+                                me</span></p>
                         <h3 class="with-logo"><img src="logos/already.svg" alt="" width="52" height="52">Already</h3>
-                        <p class="big">The AI receptionist for small businesses. It picks up every call so the
-                            owner never loses a customer to voicemail.</p>
+                        <p class="big" data-i18n="prod.al.big">An AI receptionist for small businesses. It answers every
+                            call, so no customer ends up in voicemail.</p>
                         <ul class="ticks">
-                            <li>Learns a business from its website in about 30 seconds.</li>
-                            <li>Answers calls 24/7, quotes prices and hours, and takes bookings.</li>
-                            <li>Spots an urgent call and texts the owner straight away.</li>
-                            <li>Works for dentists, clinics, salons and trades, with a live demo on the site.</li>
+                            <li data-i18n="prod.al.t1">Learns a business from its website in about 30 seconds.</li>
+                            <li data-i18n="prod.al.t2">Answers calls 24/7, quotes prices and hours, and books
+                                appointments in a built-in diary.</li>
+                            <li data-i18n="prod.al.t3">Spots urgent calls and texts the owner straight away.</li>
+                            <li data-i18n="prod.al.t4">Never invents a price or a time: anything that isn't in the
+                                business's facts becomes "let me check".</li>
                         </ul>
                         <dl class="stats">
-                            <div><dt>24/7</dt><dd>call answering</dd></div>
-                            <div><dt>~30 s</dt><dd>to learn a business</dd></div>
-                            <div><dt>12</dt><dd>language versions</dd></div>
+                            <div><dt>~350 ms</dt><dd data-i18n="prod.al.s1">to start replying</dd></div>
+                            <div><dt>24/7</dt><dd data-i18n="prod.al.s2">call answering</dd></div>
+                            <div><dt>£0</dt><dd data-i18n="prod.al.s3">AI cost per minute on local models</dd></div>
                         </dl>
+                        <p class="hood"><span data-i18n="prod.hood">Under the hood</span><code>Parakeet · Smart Turn ·
+                                Pocket TTS · own SIP/RTP stack · MCP</code></p>
                         <a class="link" href="https://already.org.uk" target="_blank" rel="noopener">already.org.uk
                             <span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="mock mock-call" aria-hidden="true">
                         <div class="call-head"><i class="ring"></i>
-                            <div><b>Incoming call</b><small>Dental practice · 21:42</small></div>
+                            <div><b data-i18n="mock.call">Incoming call</b><small data-i18n="mock.callsub">Dental
+                                    practice · 21:42</small></div>
                         </div>
-                        <p class="bub them">I've cracked a tooth and it's really painful. Can someone see me
-                            tomorrow?</p>
-                        <p class="bub us">I'm sorry, that sounds sore. I have 9:20 tomorrow morning. Shall I book
-                            it?</p>
+                        <p class="bub them" data-i18n="mock.them">I've cracked a tooth and it's really painful. Can
+                            someone see me tomorrow?</p>
+                        <p class="bub us" data-i18n="mock.us">I'm sorry, that sounds sore. I have 9:20 tomorrow
+                            morning. Shall I book it?</p>
                         <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                        <p class="sms">SMS to owner · Urgent: cracked tooth, booked 9:20</p>
+                        <p class="sms" data-i18n="mock.sms">SMS to owner · Urgent: cracked tooth, booked 9:20</p>
                     </div>
                 </article>
 
                 <article class="feature reveal">
                     <div class="feature-copy">
-                        <p class="tag"><span class="live amber"></span>In build · Founder</p>
-                        <h3 class="with-logo"><img src="logos/buzzbee.svg" alt="" width="52" height="52">Buzzbee</h3>
-                        <p class="big">An AI social media team that runs on your own machine, with you as the
-                            editor who approves.</p>
+                        <p class="tag"><span class="live"></span><span data-i18n="prod.oe.tag">Running 24/7 · Built by me</span></p>
+                        <h3 class="with-logo"><img src="logos/outreach.svg" alt="" width="52" height="52">Outreach Engine</h3>
+                        <p class="big" data-i18n="prod.oe.big">A multi-layer B2B growth engine. It finds companies, builds each one a better website, starts the conversation and runs the whole pipeline in its own CRM, around the clock.</p>
                         <ul class="ticks">
-                            <li>52 agents across 8 modules: research, listening, planning, content, posting and
-                                growth.</li>
-                            <li>Buzzbee Studio renders 3D product films in Blender from one campaign file.</li>
-                            <li>Nothing goes out without a human saying yes.</li>
+                            <li data-i18n="prod.oe.t1">A world company database of 256 million records from 20 official registers and open datasets, queried with DuckDB.</li>
+                            <li data-i18n="prod.oe.t2">Screens the UK register, matches each company to its real website, audits it and grades its finances from filed accounts.</li>
+                            <li data-i18n="prod.oe.t3">Builds every prospect a redesigned website from its own logo, photos, reviews and services, before the first email.</li>
+                            <li data-i18n="prod.oe.t4">A built-in CRM tracks every reply, bounce, opt-out, call and deal, with lead scores, a live dashboard and an Excel export.</li>
                         </ul>
                         <dl class="stats">
-                            <div><dt>52</dt><dd>agents</dd></div>
-                            <div><dt>8</dt><dd>modules</dd></div>
-                            <div><dt>13k+</dt><dd>agent runs logged</dd></div>
+                            <div><dt>4.1M</dt><dd data-i18n="prod.oe.s1">UK companies screened</dd></div>
+                            <div><dt>6,753</dt><dd data-i18n="prod.oe.s2">websites built</dd></div>
+                            <div><dt>&lt;1%</dt><dd data-i18n="prod.oe.s3">bounce rate on 8,000+ emails</dd></div>
                         </dl>
-                        <p class="fine">An advanced prototype, not yet open to customers.</p>
+                        <p class="hood"><span data-i18n="prod.hood">Under the hood</span><code>Python · DuckDB · Parquet · SQLite · Claude · Jinja2 · SMTP / IMAP · Vercel</code></p>
+                        <p class="fine" data-i18n="prod.oe.fine">Every conversation ends with a person: the engine books the call, and a human closes it.</p>
+                    </div>
+                    <div class="mock mock-crm" aria-hidden="true">
+                        <div class="crm">
+                            <div class="crm-top"><span class="pulse"></span><b data-i18n="mock.crm">Pipeline · live</b><small data-i18n="mock.cycle">next cycle in 10 min</small></div>
+                            <ol class="crm-rows">
+                                <li><span data-i18n="mock.c1">Companies screened</span><b>4,105,456</b></li>
+                                <li><span data-i18n="mock.c2">Qualified leads</span><b>442,030</b></li>
+                                <li><span data-i18n="mock.c3">With a contact email</span><b>342,113</b></li>
+                                <li><span data-i18n="mock.c4">Websites built</span><b>6,753</b></li>
+                                <li><span data-i18n="mock.c5">Companies emailed</span><b>6,732</b></li>
+                                <li class="good"><span data-i18n="mock.c6">Bounce rate</span><b>0.5%</b></li>
+                            </ol>
+                            <div class="crm-lead"><span data-i18n="mock.l1">Site score 78/100</span><span data-i18n="mock.l2">Finances: strong</span><span data-i18n="mock.l3">New site ready ✓</span><span data-i18n="mock.l4">Email 1 sent</span></div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="feature flip reveal">
+                    <div class="feature-copy">
+                        <p class="tag"><span class="live amber"></span><span data-i18n="prod.bz.tag">In build ·
+                                Founder</span></p>
+                        <h3 class="with-logo"><img src="logos/buzzbee.svg" alt="" width="52" height="52">Buzzbee</h3>
+                        <p class="big" data-i18n="prod.bz.big">An AI social media team that runs on your own machine,
+                            with you as the editor who approves.</p>
+                        <ul class="ticks">
+                            <li data-i18n="prod.bz.t1">52 agents across 8 modules: research, listening, planning,
+                                content, posting and growth.</li>
+                            <li data-i18n="prod.bz.t2">Buzzbee Studio renders 3D product films in Blender from a single
+                                campaign file.</li>
+                            <li data-i18n="prod.bz.t3">Nothing is published without a human saying yes.</li>
+                        </ul>
+                        <dl class="stats">
+                            <div><dt>52</dt><dd data-i18n="prod.bz.s1">agents</dd></div>
+                            <div><dt>8</dt><dd data-i18n="prod.bz.s2">modules</dd></div>
+                            <div><dt>13k+</dt><dd data-i18n="prod.bz.s3">agent runs logged</dd></div>
+                        </dl>
+                        <p class="hood"><span data-i18n="prod.hood">Under the hood</span><code>Python · FastAPI · SQLite ·
+                                Ollama / Claude · Blender · ffmpeg</code></p>
+                        <p class="fine" data-i18n="prod.bz.fine">An advanced prototype, not yet open to customers.</p>
                     </div>
                     <div class="mock mock-hive" aria-hidden="true">
                         <div class="hive" id="hive"></div>
-                        <div class="hive-foot"><span><i class="live"></i>Research</span><span><i
-                                    class="live amber"></i>Drafting</span><span><i class="live blue"></i>Awaiting
-                                approval</span></div>
+                        <div class="hive-foot"><span><i class="live"></i><span
+                                    data-i18n="mock.research">Research</span></span><span><i
+                                    class="live amber"></i><span data-i18n="mock.drafting">Drafting</span></span><span><i
+                                    class="live blue"></i><span data-i18n="mock.approval">Awaiting
+                                    approval</span></span></div>
                     </div>
                 </article>
+            </div>
+        </section>
+
+        <!-- See it running -->
+        <section class="dark reel" id="reel">
+            <div class="wrap">
+                <p class="eyebrow" data-i18n="reel.eyebrow">See it running</p>
+                <h2 data-i18n="reel.title">Real output,<br><span class="soft">not mock-ups.</span></h2>
+                <p class="sub" data-i18n="reel.sub">Recorded straight from my own systems: phone calls answered by Already, the Postmochi launch teaser, and 3D product films rendered by Buzzbee Studio.</p>
+                <div class="reel-row">
+                    <figure class="vcard reveal">
+                        <div class="vwrap"><video controls playsinline preload="none" poster="media/already-plumber.jpg" src="media/already-plumber.mp4"></video></div>
+                        <figcaption><b data-i18n="reel.c1h">Already · plumber, UK</b><span data-i18n="reel.c1p">A boiler breaks down out of hours. The agent checks the area, takes the caller's details and alerts the owner.</span></figcaption>
+                    </figure>
+                    <figure class="vcard reveal">
+                        <div class="vwrap"><video controls playsinline preload="none" poster="media/already-dental-us.jpg" src="media/already-dental-us.mp4"></video></div>
+                        <figcaption><b data-i18n="reel.c2h">Already · dental practice, US</b><span data-i18n="reel.c2p">A patient in pain calls at night. The agent takes her details so the practice can call back first thing.</span></figcaption>
+                    </figure>
+                    <figure class="vcard reveal">
+                        <div class="vwrap"><video muted loop playsinline preload="none" data-autoplay poster="media/postmochi-teaser.jpg" src="media/postmochi-teaser.mp4"></video></div>
+                        <figcaption><b data-i18n="reel.pmh">Postmochi · launch teaser</b><span data-i18n="reel.pmp">Produced in-house with Blender, Swift and FFmpeg.</span></figcaption>
+                    </figure>
+                </div>
+                <div class="studio reveal">
+                    <div class="studio-copy">
+                        <p class="kicker" data-i18n="reel.st.k">Buzzbee Studio</p>
+                        <h3 data-i18n="reel.st.h">Studio-grade product films for $0.</h3>
+                        <p class="lead" data-i18n="reel.st.p">One campaign file in, a finished 3D ad out. Rendered on an 8 GB MacBook Air with free tools: no stock footage, no paid AI video, no music licence.</p>
+                        <ol class="decisions">
+                            <li data-i18n="reel.st.d1"><b>Scenes written in code.</b> Cameras, lights, materials, products and fog are built in Blender from Python.</li>
+                            <li data-i18n="reel.st.d2"><b>Sound from maths.</b> Music and foley are synthesised with numpy and mixed to −14 LUFS.</li>
+                            <li data-i18n="reel.st.d3"><b>Finished in FFmpeg.</b> Bloom, colour grade, film grain and captions that can switch language without re-rendering.</li>
+                        </ol>
+                        <p class="fine-dark" data-i18n="reel.note">The products in these films are made up.</p>
+                    </div>
+                    <div class="phones">
+                        <figure class="vfilm"><div class="phone"><video muted loop playsinline preload="none" data-autoplay poster="media/buzzbee-nord.jpg" src="media/buzzbee-nord.mp4"></video></div><figcaption><b>Nord</b><span data-i18n="reel.f1">Sparkling water · EEVEE</span></figcaption></figure>
+                        <figure class="vfilm"><div class="phone"><video muted loop playsinline preload="none" data-autoplay poster="media/buzzbee-lune.jpg" src="media/buzzbee-lune.mp4"></video></div><figcaption><b>Lune</b><span data-i18n="reel.f2">Perfume · path-traced in Cycles</span></figcaption></figure>
+                        <figure class="vfilm"><div class="phone"><video muted loop playsinline preload="none" data-autoplay poster="media/buzzbee-sola.jpg" src="media/buzzbee-sola.mp4"></video></div><figcaption><b>Sola</b><span data-i18n="reel.f3">Blood orange juice · EEVEE</span></figcaption></figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Build vs buy -->
+        <section class="sec warm" id="compare">
+            <div class="wrap">
+                <p class="eyebrow" data-i18n="cmp.eyebrow">Build vs buy</p>
+                <h2 data-i18n="cmp.title">Startups charge for this.<br><span class="soft">I built my own, and went further.</span></h2>
+                <p class="sub" data-i18n="cmp.sub">AI outbound tools such as Explee, and paid voice-agent platforms, sell these jobs as a subscription. I built both end to end, on my own stack.</p>
+                <div class="cmp-grid">
+                    <article class="cmp reveal">
+                        <header><img src="logos/outreach.svg" alt="" width="40" height="40">
+                            <div><b>Outreach Engine</b><small data-i18n="cmp.1.vs">vs paid AI outbound tools</small></div>
+                        </header>
+                        <div class="cmp-cols">
+                            <div class="them">
+                                <p class="cmp-h" data-i18n="cmp.them">What they sell</p>
+                                <ul>
+                                    <li data-i18n="cmp.1.a1">Finding prospects</li>
+                                    <li data-i18n="cmp.1.a2">Writing personalised emails</li>
+                                    <li data-i18n="cmp.1.a3">Sequences and follow-ups</li>
+                                    <li data-i18n="cmp.1.a4">Billed per email or per month</li>
+                                </ul>
+                            </div>
+                            <div class="us">
+                                <p class="cmp-h" data-i18n="cmp.mine">What mine does</p>
+                                <ul>
+                                    <li data-i18n="cmp.1.b1">Screens official registers: 4.1M UK companies, from a 256M-record world database</li>
+                                    <li data-i18n="cmp.1.b2">Audits each company's website and grades its finances from filed accounts</li>
+                                    <li data-i18n="cmp.1.b3">Builds every prospect a new website before the first email: 6,753 so far</li>
+                                    <li data-i18n="cmp.1.b4">Sends inside UK business hours with PECR rules, daily caps and a suppression list: under 1% bounces</li>
+                                    <li data-i18n="cmp.1.b5">Built-in CRM with replies, calls, deals, lead scores and a live dashboard</li>
+                                    <li data-i18n="cmp.1.b6">No per-email fees</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="cmp reveal">
+                        <header><img src="logos/already.svg" alt="" width="40" height="40">
+                            <div><b>Already</b><small data-i18n="cmp.2.vs">vs paid voice-agent platforms</small></div>
+                        </header>
+                        <div class="cmp-cols">
+                            <div class="them">
+                                <p class="cmp-h" data-i18n="cmp.them">What they sell</p>
+                                <ul>
+                                    <li data-i18n="cmp.2.a1">Building phone agents</li>
+                                    <li data-i18n="cmp.2.a2">Testing and call monitoring</li>
+                                    <li data-i18n="cmp.2.a3">Calls run on their cloud</li>
+                                    <li data-i18n="cmp.2.a4">Billed per minute of AI time</li>
+                                </ul>
+                            </div>
+                            <div class="us">
+                                <p class="cmp-h" data-i18n="cmp.mine">What mine does</p>
+                                <ul>
+                                    <li data-i18n="cmp.2.b1">Starts replying in ~350 ms, with turn-taking judged from the caller's voice</li>
+                                    <li data-i18n="cmp.2.b2">Speech, language model and voice can all run locally: £0 per minute in AI costs, and audio stays on the machine</li>
+                                    <li data-i18n="cmp.2.b3">Live guards block invented prices and promises its tools can't keep</li>
+                                    <li data-i18n="cmp.2.b4">Tests generated from the call graph, with a deploy gate on by default</li>
+                                    <li data-i18n="cmp.2.b5">Built-in diary, UK-ready (999/111, British dates, PECR consent) on any SIP carrier</li>
+                                    <li data-i18n="cmp.2.b6">REST API, MCP server and signed webhooks</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engineering deep dives -->
+        <section class="dark dd" id="engineering">
+            <div class="wrap">
+                <p class="eyebrow" data-i18n="dd.eyebrow">Engineering deep dives</p>
+                <h2 data-i18n="dd.title">The hard parts,<br><span class="soft">and how I solved them.</span></h2>
+                <p class="sub" data-i18n="dd.sub">Anyone can connect an API to a chatbot. These are the parts that
+                    decide whether AI survives real users: latency, safety, reliability and cost.</p>
+
+                <div class="tabs" role="tablist" aria-label="Deep dives">
+                    <button role="tab" id="dd-t1" aria-controls="dd-p1" aria-selected="true"><img
+                            src="logos/already.svg" alt="" width="20" height="20"><span data-i18n="dd.t1">Voice AI ·
+                            Already</span></button>
+                    <button role="tab" id="dd-t6" aria-controls="dd-p6" aria-selected="false" tabindex="-1"><img
+                            src="logos/outreach.svg" alt="" width="20" height="20"><span data-i18n="dd.t6">Growth engine ·
+                            Outreach</span></button>
+                    <button role="tab" id="dd-t2" aria-controls="dd-p2" aria-selected="false" tabindex="-1"><img
+                            src="logos/emma.svg" alt="" width="20" height="20"><span data-i18n="dd.t2">Safety-first agent ·
+                            EMMA</span></button>
+                    <button role="tab" id="dd-t3" aria-controls="dd-p3" aria-selected="false" tabindex="-1"><img
+                            src="logos/merged.svg" alt="" width="20" height="20"><span data-i18n="dd.t3">Framework fix ·
+                            Haystack</span></button>
+                    <button role="tab" id="dd-t4" aria-controls="dd-p4" aria-selected="false" tabindex="-1"><img
+                            src="logos/autopilot.svg" alt="" width="20" height="20"><span data-i18n="dd.t4">LLM cost ·
+                            Irame</span></button>
+                    <button role="tab" id="dd-t5" aria-controls="dd-p5" aria-selected="false" tabindex="-1"><img
+                            src="logos/picklabel.svg" alt="" width="20" height="20"><span data-i18n="dd.t5">Vision ·
+                            PickLabel</span></button>
+                </div>
+
+                <!-- 1. Already -->
+                <div class="dd-panel" id="dd-p1" role="tabpanel" aria-labelledby="dd-t1">
+                    <div class="viz">
+                        <p class="viz-head"><span class="pulse"></span><span data-i18n="dd.1.vh">One live call, end to
+                                end</span></p>
+                        <div class="pipe">
+                            <i class="packet" aria-hidden="true"></i>
+                            <div class="node io"><span class="ic">01</span>
+                                <div><b data-i18n="dd.1.n1">Caller</b><small data-i18n="dd.1.n1s">Phone line or
+                                        browser</small></div>
+                            </div>
+                            <div class="node"><span class="ic">02</span>
+                                <div><b>SIP / RTP</b><small data-i18n="dd.1.n2s">Hand-written telephony stack</small>
+                                </div>
+                            </div>
+                            <div class="node"><span class="ic">03</span>
+                                <div><b data-i18n="dd.1.n3">Ears</b><small>Silero VAD · Smart Turn v3.2 · Parakeet
+                                        TDT</small></div>
+                            </div>
+                            <div class="node core"><span class="ic">04</span>
+                                <div><b data-i18n="dd.1.n4">Brain</b><small data-i18n="dd.1.n4s">Call graph + local-first
+                                        model router</small></div>
+                            </div>
+                            <div class="node guard"><span class="ic">05</span>
+                                <div><b data-i18n="dd.1.n5">Live guards</b><small data-i18n="dd.1.n5s">Facts · promises ·
+                                        AI disclosure</small></div>
+                            </div>
+                            <div class="node io"><span class="ic">06</span>
+                                <div><b data-i18n="dd.1.n6">Voice</b><small>Pocket TTS + Kokoro</small></div>
+                            </div>
+                        </div>
+                        <div class="outs"><span data-i18n="dd.1.o1">Diary booking</span><span data-i18n="dd.1.o2">SMS to
+                                owner</span><span data-i18n="dd.1.o3">Post-call score</span></div>
+                    </div>
+                    <div class="dd-copy">
+                        <p class="kicker" data-i18n="dd.1.k">Real-time voice AI</p>
+                        <h3 data-i18n="dd.1.h">A phone agent that doesn't feel like one.</h3>
+                        <p class="lead" data-i18n="dd.1.p">Callers hang up on bots that pause, interrupt or make things
+                            up. I built Already's voice engine around three problems: timing, honesty and cost.</p>
+                        <ol class="decisions">
+                            <li data-i18n="dd.1.d1"><b>Turn-taking from the voice, not a timer.</b> Smart Turn judges
+                                when a caller has finished from how their voice falls, so it doesn't cut people off or
+                                leave dead air. Talk over it and it stops.</li>
+                            <li data-i18n="dd.1.d2"><b>Guards that run during the call.</b> A price, time or number that
+                                isn't in the business's facts is swapped for "let me check", and the agent can only
+                                promise what its tools can actually do.</li>
+                            <li data-i18n="dd.1.d3"><b>Local-first models with failover.</b> Speech-to-text, the language
+                                model and the voice can all run on local models. A router with circuit breakers switches
+                                provider before a reply is due, so calls never wait.</li>
+                            <li data-i18n="dd.1.d4"><b>Tests written from the call graph.</b> Every ending, safety rule
+                                and fact gets a test, and a failing test blocks the deploy.</li>
+                        </ol>
+                        <dl class="mgrid">
+                            <div><dt>~350 ms</dt><dd data-i18n="dd.1.m1">median time to start replying</dd></div>
+                            <div><dt>~0.1 s</dt><dd data-i18n="dd.1.m2">speech-to-text per reply</dd></div>
+                            <div><dt>32</dt><dd data-i18n="dd.1.m3">intents understood at any point in a call</dd></div>
+                            <div><dt>£0</dt><dd data-i18n="dd.1.m4">model cost per minute on local models</dd></div>
+                        </dl>
+                        <p class="chips"><span>Python</span><span>Parakeet TDT 0.6B</span><span>Smart Turn
+                                v3.2</span><span>Silero VAD</span><span>Pocket TTS</span><span>Kokoro</span><span>SIP /
+                                RTP</span><span>SQLite WAL</span><span>MCP</span><span>OpenAPI</span></p>
+                        <p class="dd-links"><a href="https://already.org.uk" target="_blank"
+                                rel="noopener">already.org.uk ↗</a></p>
+                    </div>
+                </div>
+
+                <!-- 6. Outreach Engine -->
+                <div class="dd-panel" id="dd-p6" role="tabpanel" aria-labelledby="dd-t6" hidden>
+                    <div class="viz">
+                        <p class="viz-head"><span class="pulse"></span><span data-i18n="dd.6.vh">One daemon, every 10 minutes</span></p>
+                        <div class="pipe">
+                            <i class="packet" aria-hidden="true"></i>
+                            <div class="node io"><span class="ic">01</span>
+                                <div><b data-i18n="dd.6.n1">World database</b><small data-i18n="dd.6.n1s">256M records · 20 sources · DuckDB</small></div>
+                            </div>
+                            <div class="node"><span class="ic">02</span>
+                                <div><b>Scout</b><small data-i18n="dd.6.n2s">Register → website match → audit → finances</small></div>
+                            </div>
+                            <div class="node core"><span class="ic">03</span>
+                                <div><b>Builder + Studio</b><small data-i18n="dd.6.n3s">A new website for every prospect</small></div>
+                            </div>
+                            <div class="node"><span class="ic">04</span>
+                                <div><b>Outreach</b><small data-i18n="dd.6.n4s">3-step sequence · UK hours · daily cap</small></div>
+                            </div>
+                            <div class="node guard"><span class="ic">05</span>
+                                <div><b data-i18n="dd.6.n5">Compliance</b><small data-i18n="dd.6.n5s">PECR · suppression list · bounce brake</small></div>
+                            </div>
+                            <div class="node io"><span class="ic">06</span>
+                                <div><b data-i18n="dd.6.n6">Inbox + CRM</b><small data-i18n="dd.6.n6s">Replies stop follow-ups · deals · lead score</small></div>
+                            </div>
+                        </div>
+                        <div class="outs"><span data-i18n="dd.6.o1">Live dashboard</span><span data-i18n="dd.6.o2">Excel export</span><span data-i18n="dd.6.o3">Call booked</span></div>
+                    </div>
+                    <div class="dd-copy">
+                        <p class="kicker" data-i18n="dd.6.k">Data engineering + growth automation</p>
+                        <h3 data-i18n="dd.6.h">A growth team that runs while I sleep.</h3>
+                        <p class="lead" data-i18n="dd.6.p">Most outbound tools rent you a contact list and a sequencer. I built the whole stack: the data layer, the qualification, a personalised website for every prospect, the sending and the CRM, in one always-on engine.</p>
+                        <ol class="decisions">
+                            <li data-i18n="dd.6.d1"><b>A data layer at country scale.</b> 20 official registers and open place datasets, 12 GB of Parquet and one DuckDB view over 256 million records from 262 countries and territories.</li>
+                            <li data-i18n="dd.6.d2"><b>Proof before pitch.</b> The engine only writes to a company after it has matched the right website, audited it and built a better one, so every email links to something real.</li>
+                            <li data-i18n="dd.6.d3"><b>Compliance as code.</b> UK business hours, daily caps, a suppression list and PECR rules are enforced by the sender itself, and a reply, bounce or opt-out stops follow-ups on the next cycle.</li>
+                            <li data-i18n="dd.6.d4"><b>A loop that heals itself.</b> One daemon runs all three agents every 10 minutes. Each step is isolated, so a failure is logged and retried and never stops the engine.</li>
+                        </ol>
+                        <dl class="mgrid">
+                            <div><dt>4.1M</dt><dd data-i18n="dd.6.m1">UK companies screened</dd></div>
+                            <div><dt>442k</dt><dd data-i18n="dd.6.m2">qualified leads in the CRM</dd></div>
+                            <div><dt>6,753</dt><dd data-i18n="dd.6.m3">websites built</dd></div>
+                            <div><dt>&lt;1%</dt><dd data-i18n="dd.6.m4">bounces on 8,000+ emails</dd></div>
+                        </dl>
+                        <p class="chips"><span>Python</span><span>DuckDB</span><span>Parquet</span><span>SQLite</span><span>Companies House</span><span>Claude</span><span>Jinja2</span><span>SMTP / IMAP</span><span>Vercel</span></p>
+                    </div>
+                </div>
+
+                <!-- 2. EMMA -->
+                <div class="dd-panel" id="dd-p2" role="tabpanel" aria-labelledby="dd-t2" hidden>
+                    <div class="viz">
+                        <p class="viz-head"><span class="pulse"></span><span data-i18n="dd.2.vh">Every patient message,
+                                every time</span></p>
+                        <div class="pipe">
+                            <i class="packet" aria-hidden="true"></i>
+                            <div class="node io"><span class="ic">01</span>
+                                <div><b data-i18n="dd.2.n1">Patient</b><small data-i18n="dd.2.n1s">Call, SMS or
+                                        WhatsApp</small></div>
+                            </div>
+                            <div class="node guard"><span class="ic">02</span>
+                                <div><b data-i18n="dd.2.n2">Safety scan first</b><small data-i18n="dd.2.n2s">Chest pain ·
+                                        stroke signs · suicidal thoughts</small></div>
+                            </div>
+                            <div class="node"><span class="ic">03</span>
+                                <div><b data-i18n="dd.2.n3">Context and intent</b><small data-i18n="dd.2.n3s">Records,
+                                        history, medication, allergies</small></div>
+                            </div>
+                            <div class="node core"><span class="ic">04</span>
+                                <div><b data-i18n="dd.2.n4">ReAct loop</b><small data-i18n="dd.2.n4s">Think → act with 18
+                                        tools → observe</small></div>
+                            </div>
+                            <div class="node"><span class="ic">05</span>
+                                <div><b data-i18n="dd.2.n5">Self-evaluation</b><small data-i18n="dd.2.n5s">Judge model
+                                        scores 1 to 10</small></div>
+                            </div>
+                        </div>
+                        <div class="outs"><span data-i18n="dd.2.o1">999 protocol</span><span data-i18n="dd.2.o2">Booking
+                                + SMS</span><span data-i18n="dd.2.o3">Duty GP flag</span></div>
+                    </div>
+                    <div class="dd-copy">
+                        <p class="kicker" data-i18n="dd.2.k">Clinical AI agent</p>
+                        <h3 data-i18n="dd.2.h">An NHS receptionist that puts safety before speed.</h3>
+                        <p class="lead" data-i18n="dd.2.p">A GP surgery's phone line mixes routine bookings with real
+                            emergencies. EMMA is a ReAct agent that reasons, acts with 18 tools and checks its own
+                            work, with a safety scan that always runs first.</p>
+                        <ol class="decisions">
+                            <li data-i18n="dd.2.d1"><b>Safety first, every turn.</b> Each message is checked for red
+                                flags before anything else, so an emergency is never lost behind a booking request.
+                            </li>
+                            <li data-i18n="dd.2.d2"><b>18 tools the agent chains on its own.</b> Patient lookup,
+                                booking, NICE-guideline triage with SNOMED CT codes, prescriptions, SMS and WhatsApp.
+                            </li>
+                            <li data-i18n="dd.2.d3"><b>A 999 protocol, not a disclaimer.</b> Cardiac or stroke signs
+                                trigger the emergency protocol: 999 guidance for the patient, an SMS to their emergency
+                                contact and a flag for the GP.</li>
+                            <li data-i18n="dd.2.d4"><b>It grades itself.</b> A judge model scores every conversation in
+                                the background, and SMS replies are handled automatically: "YES" books, "WORSE"
+                                escalates to the duty GP.</li>
+                        </ol>
+                        <dl class="mgrid">
+                            <div><dt>1.3 s</dt><dd data-i18n="dd.2.m1">response time, cut from 62 s</dd></div>
+                            <div><dt>456 ms</dt><dd data-i18n="dd.2.m2">to greet a caller</dd></div>
+                            <div><dt>18</dt><dd data-i18n="dd.2.m3">tools the agent uses on its own</dd></div>
+                            <div><dt>9,235</dt><dd data-i18n="dd.2.m4">lines of TypeScript</dd></div>
+                        </dl>
+                        <p class="chips"><span>TypeScript</span><span>Next.js</span><span>Groq</span><span>Llama 4
+                                Maverick</span><span>Prisma</span><span>Twilio</span><span>SNOMED CT</span></p>
+                        <p class="dd-links"><a href="https://app-ashy-seven-13.vercel.app/" target="_blank"
+                                rel="noopener"><span data-i18n="dd.demo">Live demo</span> ↗</a><a
+                                href="https://github.com/Waqar53/EMMA" target="_blank" rel="noopener"><span
+                                    data-i18n="dd.code">Code</span> ↗</a></p>
+                    </div>
+                </div>
+
+                <!-- 3. Haystack -->
+                <div class="dd-panel" id="dd-p3" role="tabpanel" aria-labelledby="dd-t3" hidden>
+                    <div class="viz viz-code">
+                        <div class="code-bar"><i></i><i></i><i></i><span>haystack/components/agents/agent.py</span>
+                        </div>
+<pre class="code" tabindex="0"><code><span class="l hunk">@@ async def run_async(...)</span>
+<span class="l del">-    _validate_tool_breakpoint_is_valid(agent_breakpoint=break_point, tools=self.tools)</span>
+<span class="l add">+    _validate_tool_breakpoint_is_valid(agent_breakpoint=break_point, tools=tools)</span>
+<span class="l">     ...</span>
+<span class="l add">+  <span class="k">except</span> PipelineRuntimeError <span class="k">as</span> e:</span>
+<span class="l add">+      agent_name = <span class="f">getattr</span>(self, <span class="s">"__component_name__"</span>, <span class="k">None</span>)</span>
+<span class="l add">+      tool_name = <span class="f">getattr</span>(e.__cause__, <span class="s">"tool_name"</span>, <span class="k">None</span>)</span>
+<span class="l add">+      pipe_snapshot = <span class="f">_create_pipeline_snapshot_from_tool_invoker</span>(</span>
+<span class="l add">+          tool_name=tool_name, agent_name=agent_name,</span>
+<span class="l add">+          execution_context=exe_context, break_point=<span class="k">None</span></span>
+<span class="l add">+      )</span>
+<span class="l add">+      new_error = PipelineRuntimeError.<span class="f">from_exception</span>(agent_name <span class="k">or</span> <span class="s">"Agent"</span>, Agent, e)</span>
+<span class="l add">+      new_error.pipeline_snapshot = pipe_snapshot</span>
+<span class="l add">+      <span class="c"># If Agent is not in a pipeline, we save the snapshot to a file or invoke a custom callback.</span></span>
+<span class="l add">+      <span class="k">if</span> agent_name <span class="k">is None</span>:</span>
+<span class="l add">+          new_error.pipeline_snapshot_file_path = <span class="f">_save_pipeline_snapshot</span>(</span>
+<span class="l add">+              pipeline_snapshot=pipe_snapshot, snapshot_callback=snapshot_callback</span>
+<span class="l add">+          )</span>
+<span class="l add">+      <span class="k">raise</span> new_error <span class="k">from</span> e</span></code></pre>
+                        <div class="code-foot"><span>+192 −5</span><span>3 files</span><span data-i18n="dd.3.cf">merged
+                                by deepset</span></div>
+                    </div>
+                    <div class="dd-copy">
+                        <p class="kicker" data-i18n="dd.3.k">Open-source framework</p>
+                        <h3 data-i18n="dd.3.h">Fixing how a production agent framework fails.</h3>
+                        <p class="lead" data-i18n="dd.3.p">In Haystack, an agent's async run handled crashes
+                            differently from its normal run: errors lost the agent's context and couldn't be resumed. I
+                            made both paths behave the same.</p>
+                        <ol class="decisions">
+                            <li data-i18n="dd.3.d1"><b>Errors carry context.</b> Failures inside the chat generator or a
+                                tool are re-raised as <code>PipelineRuntimeError</code> with the agent's name attached.
+                            </li>
+                            <li data-i18n="dd.3.d2"><b>Every crash can be resumed.</b> The error carries a pipeline
+                                snapshot, and a standalone agent saves it to a file or a callback, so the run can be
+                                debugged and restarted where it stopped.</li>
+                            <li data-i18n="dd.3.d3"><b>Breakpoints follow runtime tools.</b> Tool breakpoints are now
+                                checked against the tools chosen for that run, not the ones set at start-up.</li>
+                            <li data-i18n="dd.3.d4"><b>Covered by regression tests,</b> reviewed by the deepset team and
+                                shipped to every Haystack user in v2.26.0.</li>
+                        </ol>
+                        <dl class="mgrid">
+                            <div><dt>27k+</dt><dd data-i18n="dd.3.m1">GitHub stars on Haystack</dd></div>
+                            <div><dt>+192</dt><dd data-i18n="dd.3.m2">lines added across 3 files</dd></div>
+                            <div><dt>4</dt><dd data-i18n="dd.3.m3">regression tests added</dd></div>
+                            <div><dt>v2.26.0</dt><dd data-i18n="dd.3.m4">release it shipped in</dd></div>
+                        </dl>
+                        <p class="chips"><span>Python</span><span>asyncio</span><span>pytest</span><span>Haystack
+                                2.x</span><span>Agents</span><span>Breakpoints</span></p>
+                        <p class="dd-links"><a href="https://github.com/deepset-ai/haystack/pull/10639" target="_blank"
+                                rel="noopener"><span data-i18n="dd.pr">Read the pull request</span> ↗</a></p>
+                    </div>
+                </div>
+
+                <!-- 4. LLM cost -->
+                <div class="dd-panel" id="dd-p4" role="tabpanel" aria-labelledby="dd-t4" hidden>
+                    <div class="viz">
+                        <p class="viz-head"><span class="pulse"></span><span data-i18n="dd.4.vh">Where every token
+                                goes</span></p>
+                        <div class="pipe">
+                            <i class="packet" aria-hidden="true"></i>
+                            <div class="node io"><span class="ic">01</span>
+                                <div><b data-i18n="dd.4.n1">Agent run</b><small data-i18n="dd.4.n1s">Many model calls per
+                                        task</small></div>
+                            </div>
+                            <div class="node guard"><span class="ic">02</span>
+                                <div><b data-i18n="dd.4.n2">Stable tool list</b><small data-i18n="dd.4.n2s">Fixed once at
+                                        the start of the run</small></div>
+                            </div>
+                            <div class="node core"><span class="ic">03</span>
+                                <div><b data-i18n="dd.4.n3">Model call</b><small data-i18n="dd.4.n3s">Identical prompt
+                                        prefix, so the cache hits</small></div>
+                            </div>
+                            <div class="node"><span class="ic">04</span>
+                                <div><b data-i18n="dd.4.n4">Trace</b><small data-i18n="dd.4.n4s">Tokens · cost · cache
+                                        misses</small></div>
+                            </div>
+                            <div class="node io"><span class="ic">05</span>
+                                <div><b data-i18n="dd.4.n5">Usage view</b><small data-i18n="dd.4.n5s">Turn by turn, per
+                                        run</small></div>
+                            </div>
+                        </div>
+                        <div class="outs"><span data-i18n="dd.4.o1">Lower bills</span><span data-i18n="dd.4.o2">Costly
+                                turns found fast</span><span data-i18n="dd.4.o3">Reliable reruns</span></div>
+                    </div>
+                    <div class="dd-copy">
+                        <p class="kicker" data-i18n="dd.4.k">LLM cost and reliability</p>
+                        <h3 data-i18n="dd.4.h">Making every model call visible, and cheaper.</h3>
+                        <p class="lead" data-i18n="dd.4.p">On an AI audit platform, one agent run makes many model calls,
+                            and cost hides in the gaps between them. I built the tracing that shows where the tokens and
+                            money go, and fixed what was breaking the prompt cache.</p>
+                        <ol class="decisions">
+                            <li data-i18n="dd.4.d1"><b>Every model call traced.</b> Tokens in and out, cost and cache
+                                misses are recorded for each call and shown turn by turn for every run.</li>
+                            <li data-i18n="dd.4.d2"><b>One tool list per run.</b> Tools are fixed once at the start, so
+                                the prompt prefix stays identical and the provider's prompt cache keeps hitting.</li>
+                            <li data-i18n="dd.4.d3"><b>Reruns you can trust.</b> Saved workflows now rerun correctly,
+                                even when their input tables are messy.</li>
+                        </ol>
+                        <dl class="mgrid">
+                            <div><dt data-i18n="dd.4.m1h">Every call</dt><dd data-i18n="dd.4.m1">traced for tokens, cost
+                                    and cache misses</dd></div>
+                            <div><dt data-i18n="dd.4.m2h">Stable</dt><dd data-i18n="dd.4.m2">prompt prefix across a whole
+                                    run</dd></div>
+                        </dl>
+                        <p class="chips"><span>Python</span><span>LLM APIs</span><span>Prompt
+                                caching</span><span>Observability</span><span>Agent workflows</span></p>
+                    </div>
+                </div>
+
+                <!-- 5. PickLabel -->
+                <div class="dd-panel" id="dd-p5" role="tabpanel" aria-labelledby="dd-t5" hidden>
+                    <div class="viz">
+                        <p class="viz-head"><span class="pulse"></span><span data-i18n="dd.5.vh">From one pick to a
+                                trained model</span></p>
+                        <div class="pipe">
+                            <i class="packet" aria-hidden="true"></i>
+                            <div class="node io"><span class="ic">01</span>
+                                <div><b data-i18n="dd.5.n1">Robot pick</b><small data-i18n="dd.5.n1s">Frames before and
+                                        after · grasp point · gripper feedback</small></div>
+                            </div>
+                            <div class="node"><span class="ic">02</span>
+                                <div><b data-i18n="dd.5.n2">Change map</b><small data-i18n="dd.5.n2s">Frames aligned, what
+                                        moved is found</small></div>
+                            </div>
+                            <div class="node core"><span class="ic">03</span>
+                                <div><b data-i18n="dd.5.n3">Mask</b><small>GrabCut · SAM 2.1 · SAM 3</small></div>
+                            </div>
+                            <div class="node guard"><span class="ic">04</span>
+                                <div><b data-i18n="dd.5.n4">Quality score</b><small data-i18n="dd.5.n4s">Accept · review ·
+                                        hard example</small></div>
+                            </div>
+                            <div class="node io"><span class="ic">05</span>
+                                <div><b data-i18n="dd.5.n5">Student model</b><small>YOLO11n-seg → ROS 2</small></div>
+                            </div>
+                        </div>
+                        <div class="outs"><span>Roboflow</span><span data-i18n="dd.5.o2">Browser demo</span><span
+                                data-i18n="dd.5.o3">Edge-ready model</span></div>
+                    </div>
+                    <div class="dd-copy">
+                        <p class="kicker" data-i18n="dd.5.k">Robotics computer vision</p>
+                        <h3 data-i18n="dd.5.h">Free training data from every robot pick.</h3>
+                        <p class="lead" data-i18n="dd.5.p">Labelling images for a waste-sorting robot is slow and
+                            expensive. PickLabel turns each pick the robot already makes into a segmentation label, then
+                            trains a small model that can stand in for the big one.</p>
+                        <ol class="decisions">
+                            <li data-i18n="dd.5.d1"><b>The robot is the labeller.</b> The frames before and after a pick,
+                                the grasp point and the gripper's feedback show exactly which object moved.</li>
+                            <li data-i18n="dd.5.d2"><b>Masks with a quality score.</b> A change map plus GrabCut, SAM 2.1
+                                or SAM 3 draws the mask, and every mask is scored before it's trusted.</li>
+                            <li data-i18n="dd.5.d3"><b>Three lanes into Roboflow.</b> Each label is accepted, sent for
+                                human review or kept as a hard example.</li>
+                            <li data-i18n="dd.5.d4"><b>A student model for the edge.</b> A YOLO11n-seg model trained on
+                                these labels drops into a ROS 2 stack.</li>
+                        </ol>
+                        <dl class="mgrid">
+                            <div><dt>0.917</dt><dd data-i18n="dd.5.m1">mean IoU with SAM 2.1</dd></div>
+                            <div><dt>21/21</dt><dd data-i18n="dd.5.m2">missed grasps caught</dd></div>
+                            <div><dt>88/99</dt><dd data-i18n="dd.5.m3">labels accepted automatically</dd></div>
+                            <div><dt>0.8 s</dt><dd data-i18n="dd.5.m4">per pick on a CPU</dd></div>
+                        </dl>
+                        <p class="fine-dark" data-i18n="dd.5.fine">Benchmarked on 120 picks with simulated object
+                            removal. A prototype, not yet run on a real robot.</p>
+                        <p class="chips"><span>Python</span><span>OpenCV</span><span>SAM 2.1</span><span>YOLO11</span><span>ROS
+                                2</span><span>Roboflow</span><span>Pyodide</span></p>
+                        <p class="dd-links"><a href="https://picklabel.vercel.app" target="_blank" rel="noopener"><span
+                                    data-i18n="dd.try">Try the demo</span> ↗</a><a
+                                href="https://github.com/Waqar53/picklable" target="_blank" rel="noopener"><span
+                                    data-i18n="dd.code">Code</span> ↗</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Insights -->
+        <section class="sec insights" id="insights">
+            <div class="wrap">
+                <p class="eyebrow" data-i18n="ins.eyebrow">Insights from my own data</p>
+                <h2 data-i18n="ins.title">What 442,030 UK business websites<br><span class="soft">actually look like.</span></h2>
+                <p class="sub" data-i18n="ins.sub">My outreach engine audits every website it finds and keeps a world database of 256 million business records. These are live numbers from it, not estimates.</p>
+                <div class="ins-grid">
+                    <figure class="chart reveal">
+                        <figcaption><b data-i18n="ins.c1h">The most common website problems</b><small data-i18n="ins.c1s">Number of sites affected, out of 442,030 audited</small></figcaption>
+                        <ol class="bars" data-total="442030" data-unit="js.sites">
+                            <li tabindex="0" data-v="118529"><span class="bl" data-i18n="ins.i1">No social sharing tags</span><span class="bt"><i style="--w:100.0%"></i></span><span class="bv">118.5k</span></li>
+                            <li tabindex="0" data-v="113655"><span class="bl" data-i18n="ins.i2">No main heading (H1)</span><span class="bt"><i style="--w:95.9%"></i></span><span class="bv">113.7k</span></li>
+                            <li tabindex="0" data-v="107840"><span class="bl" data-i18n="ins.i3">No description for Google</span><span class="bt"><i style="--w:91.0%"></i></span><span class="bv">107.8k</span></li>
+                            <li tabindex="0" data-v="64300"><span class="bl" data-i18n="ins.i4">Footer shows an old © year</span><span class="bt"><i style="--w:54.2%"></i></span><span class="bv">64.3k</span></li>
+                            <li tabindex="0" data-v="60372"><span class="bl" data-i18n="ins.i5">Loads insecure http:// files</span><span class="bt"><i style="--w:50.9%"></i></span><span class="bv">60.4k</span></li>
+                            <li tabindex="0" data-v="53941"><span class="bl" data-i18n="ins.i6">Internet Explorer workarounds</span><span class="bt"><i style="--w:45.5%"></i></span><span class="bv">53.9k</span></li>
+                            <li tabindex="0" data-v="42180"><span class="bl" data-i18n="ins.i7">Dead Google Analytics tag (off since 2023)</span><span class="bt"><i style="--w:35.6%"></i></span><span class="bv">42.2k</span></li>
+                            <li tabindex="0" data-v="30444"><span class="bl" data-i18n="ins.i8">Script library from 2016 or earlier</span><span class="bt"><i style="--w:25.7%"></i></span><span class="bv">30.4k</span></li>
+                            <li tabindex="0" data-v="23988"><span class="bl" data-i18n="ins.i9">Slow to respond</span><span class="bt"><i style="--w:20.2%"></i></span><span class="bv">24.0k</span></li>
+                            <li tabindex="0" data-v="18440"><span class="bl" data-i18n="ins.i10">Not mobile-friendly</span><span class="bt"><i style="--w:15.6%"></i></span><span class="bv">18.4k</span></li>
+                        </ol>
+                    </figure>
+                    <figure class="chart reveal">
+                        <figcaption><b data-i18n="ins.c2h">Where the 256M records come from</b><small data-i18n="ins.c2s">World company database, top 10 of 262 countries and territories</small></figcaption>
+                        <ol class="bars" data-total="255873712" data-unit="js.records">
+                            <li tabindex="0" data-v="51877045" data-cc="US"><span class="bl">United States</span><span class="bt"><i style="--w:100.0%"></i></span><span class="bv">51.9M</span></li>
+                            <li tabindex="0" data-v="21281097" data-cc="FR"><span class="bl">France</span><span class="bt"><i style="--w:41.0%"></i></span><span class="bv">21.3M</span></li>
+                            <li tabindex="0" data-v="14178014" data-cc="PE"><span class="bl">Peru</span><span class="bt"><i style="--w:27.3%"></i></span><span class="bv">14.2M</span></li>
+                            <li tabindex="0" data-v="13967752" data-cc="GB"><span class="bl">United Kingdom</span><span class="bt"><i style="--w:26.9%"></i></span><span class="bv">14.0M</span></li>
+                            <li tabindex="0" data-v="12369195" data-cc="JP"><span class="bl">Japan</span><span class="bt"><i style="--w:23.8%"></i></span><span class="bv">12.4M</span></li>
+                            <li tabindex="0" data-v="11591037" data-cc="AU"><span class="bl">Australia</span><span class="bt"><i style="--w:22.3%"></i></span><span class="bv">11.6M</span></li>
+                            <li tabindex="0" data-v="10828273" data-cc="BR"><span class="bl">Brazil</span><span class="bt"><i style="--w:20.9%"></i></span><span class="bv">10.8M</span></li>
+                            <li tabindex="0" data-v="10457848" data-cc="ID"><span class="bl">Indonesia</span><span class="bt"><i style="--w:20.2%"></i></span><span class="bv">10.5M</span></li>
+                            <li tabindex="0" data-v="9898675" data-cc="DE"><span class="bl">Germany</span><span class="bt"><i style="--w:19.1%"></i></span><span class="bv">9.9M</span></li>
+                            <li tabindex="0" data-v="9612504" data-cc="TR"><span class="bl">Türkiye</span><span class="bt"><i style="--w:18.5%"></i></span><span class="bv">9.6M</span></li>
+                        </ol>
+                    </figure>
+                </div>
             </div>
         </section>
 
         <!-- Services -->
         <section class="sec warm" id="services">
             <div class="wrap">
-                <p class="eyebrow">What I can build for you</p>
-                <h2>Pick the problem.<br><span class="soft">I'll build the thing that removes it.</span></h2>
+                <p class="eyebrow" data-i18n="svc.eyebrow">What I can build for you</p>
+                <h2 data-i18n="svc.title">Pick the problem.<br><span class="soft">I'll build the thing that removes
+                        it.</span></h2>
                 <div class="grid3">
                     <article class="svc reveal">
                         <span class="num">01</span>
-                        <h3>AI agents that do the work</h3>
-                        <p>Agents with real tools: calendars, CRMs, inboxes, your own API. Built with guardrails
-                            and a judge model so they stay inside the lines.</p>
-                        <small>As built in: EMMA, Postmochi, Buzzbee</small>
+                        <h3 data-i18n="svc.1.h">AI agents that do real work</h3>
+                        <p data-i18n="svc.1.p">Agents with real tools: calendars, CRMs, inboxes and your own APIs.
+                            Guardrails and a judge model keep them inside the lines.</p>
+                        <small><span data-i18n="svc.as">In action:</span> EMMA, Postmochi, Buzzbee</small>
                     </article>
                     <article class="svc reveal">
                         <span class="num">02</span>
-                        <h3>Voice AI and receptionists</h3>
-                        <p>A phone line that answers every call, books, takes messages and escalates the urgent
-                            ones to a person.</p>
-                        <small>As built in: Already, EMMA</small>
+                        <h3 data-i18n="svc.2.h">Voice AI and phone agents</h3>
+                        <p data-i18n="svc.2.p">A line that answers every call in a natural voice, books, takes messages
+                            and hands urgent calls to a person.</p>
+                        <small><span data-i18n="svc.as">In action:</span> Already, EMMA</small>
                     </article>
                     <article class="svc reveal">
                         <span class="num">03</span>
-                        <h3>RAG over your documents</h3>
-                        <p>Ask questions of policies, filings, tickets or reports and get answers that cite the
+                        <h3 data-i18n="svc.3.h">RAG over your documents</h3>
+                        <p data-i18n="svc.3.p">Answers from policies, filings, tickets or reports that cite their
                             source and are checked before they reach you.</p>
-                        <small>As built in: COREP assistant, Context Autopilot</small>
+                        <small><span data-i18n="svc.as">In action:</span> COREP assistant, Context Autopilot</small>
                     </article>
                     <article class="svc reveal">
                         <span class="num">04</span>
-                        <h3>AI product MVPs</h3>
-                        <p>From a one-line idea to a deployed product with login, payments-ready backend and a
+                        <h3 data-i18n="svc.4.h">AI product MVPs</h3>
+                        <p data-i18n="svc.4.p">From a one-line idea to a deployed product with login, backend and
                             landing page. Weeks, not quarters.</p>
-                        <small>As built in: Postmochi, Already</small>
+                        <small><span data-i18n="svc.as">In action:</span> Postmochi, Already</small>
                     </article>
                     <article class="svc reveal">
                         <span class="num">05</span>
-                        <h3>Content and video pipelines</h3>
-                        <p>Systems that research, script, cut, caption and render: launch films, shorts and
-                            social posts, with your approval before anything is published.</p>
-                        <small>As built in: Launch film engine, Buzzbee Studio</small>
+                        <h3 data-i18n="svc.5.h">Growth engines and AI outbound</h3>
+                        <p data-i18n="svc.5.p">Systems that find and qualify the right companies, personalise outreach and content, and track every deal in a built-in CRM.</p>
+                        <small><span data-i18n="svc.as">In action:</span> Outreach Engine, Postmochi, Launch film engine</small>
                     </article>
                     <article class="svc reveal">
                         <span class="num">06</span>
-                        <h3>LLM cost and reliability</h3>
-                        <p>Tracing for every model call, prompt caching that actually hits, evals and regression
-                            tests. Lower bills, fewer surprises.</p>
-                        <small>As done at: Irame, Haystack, Instructor</small>
+                        <h3 data-i18n="svc.6.h">LLM cost and reliability</h3>
+                        <p data-i18n="svc.6.p">Tracing for every model call, prompt caching that actually hits, evals
+                            and regression tests. Lower bills, fewer surprises.</p>
+                        <small><span data-i18n="svc.as">In action:</span> Irame, Haystack, Instructor</small>
                     </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- How we work -->
+        <section class="sec" id="how">
+            <div class="wrap split">
+                <div>
+                    <p class="eyebrow" data-i18n="how.eyebrow">How we'd work together</p>
+                    <h2 data-i18n="how.title">Your idea in.<br>Working product out.</h2>
+                    <ol class="steps">
+                        <li class="reveal"><span>01</span>
+                            <div>
+                                <h3 data-i18n="how.1.h">I learn your business</h3>
+                                <p data-i18n="how.1.p">One call. I map the workflow, the data you already have and the
+                                    one result that would make this worth paying for.</p>
+                            </div>
+                        </li>
+                        <li class="reveal"><span>02</span>
+                            <div>
+                                <h3 data-i18n="how.2.h">I build it end to end</h3>
+                                <p data-i18n="how.2.p">Agents, backend, interface and deployment. You get a working
+                                    link in the first week, not a slide deck.</p>
+                            </div>
+                        </li>
+                        <li class="reveal"><span>03</span>
+                            <div>
+                                <h3 data-i18n="how.3.h">It runs, and I keep it running</h3>
+                                <p data-i18n="how.3.p">Guardrails, tests, cost tracking and a human approval step
+                                    wherever a mistake would be expensive.</p>
+                            </div>
+                        </li>
+                    </ol>
+                    <a class="btn btn-dark btn-lg" href="https://cal.id/mohd" target="_blank" rel="noopener"><span
+                            data-i18n="cta.book">Book a call</span> <span class="arr" aria-hidden="true">→</span></a>
+                </div>
+                <div class="window reveal" aria-hidden="true">
+                    <div class="window-bar"><i></i><i></i><i></i><span>agent run · your-company.com</span></div>
+                    <div class="log" id="log">
+                        <p><b class="ok">✓</b> <span data-i18n="log.1">Read the website and 14 pages of docs</span></p>
+                        <p><b class="ok">✓</b> <span data-i18n="log.2">Built the knowledge base</span></p>
+                        <p><b class="ok">✓</b> <span data-i18n="log.3">Tool: check_calendar → 3 free slots</span></p>
+                        <p><b class="ok">✓</b> <span data-i18n="log.4">Tool: book_appointment → confirmed</span></p>
+                        <p><b class="ok">✓</b> <span data-i18n="log.5">Guardrail: urgent case, texted the owner</span>
+                        </p>
+                        <p><b class="ok">✓</b> <span data-i18n="log.6">Judge model scored the answer 9/10</span></p>
+                        <p><b class="run">●</b> <span data-i18n="log.7">Waiting for your approval</span><span
+                                class="caret"></span></p>
+                    </div>
+                    <div class="window-foot"><span><span data-i18n="log.tokens">tokens</span> 4,812</span><span><span
+                                data-i18n="log.cost">cost</span> $0.003</span><span>1.3 s</span></div>
                 </div>
             </div>
         </section>
@@ -369,81 +1115,100 @@
         <!-- Selected work -->
         <section class="sec" id="work">
             <div class="wrap">
-                <p class="eyebrow">Selected work</p>
-                <h2>Built, tested, and open to inspect.</h2>
-                <p class="sub">Each one solves a specific problem. Most have the code or a demo one click away.</p>
+                <p class="eyebrow" data-i18n="work.eyebrow">Selected work</p>
+                <h2 data-i18n="work.title">Built, tested and open to inspect.</h2>
+                <p class="sub" data-i18n="work.sub">Each one solves a specific problem. Most have the code or a demo one
+                    click away.</p>
                 <div class="grid2">
                     <a class="work reveal" href="https://github.com/Waqar53/EMMA" target="_blank" rel="noopener">
-                        <div class="work-top"><img class="wlogo" src="logos/emma.svg" alt="" width="44" height="44"><span class="chip">Healthcare · Voice agent</span><span
+                        <div class="work-top"><img class="wlogo" src="logos/emma.svg" alt="" width="44"
+                                height="44"><span class="chip" data-i18n="work.1.c">Healthcare · Voice agent</span><span
                                 class="go">↗</span></div>
-                        <h3>EMMA, an AI receptionist for NHS GP surgeries</h3>
-                        <p>A ReAct agent with 18 tools, SNOMED CT triage and the NHS FHIR R4 sandbox. Red-flag
-                            symptoms escalate to a human, and a judge model reviews the answers.</p>
-                        <div class="metric"><b>62 s → 1.3 s</b><span>response time</span></div>
-                        <div class="tech">TypeScript · Next.js · Groq · Ollama · Prisma · Twilio</div>
+                        <h3 data-i18n="work.1.h">EMMA, an AI receptionist for NHS GP surgeries</h3>
+                        <p data-i18n="work.1.p">A ReAct agent with 18 tools, NICE-guideline triage with SNOMED CT codes
+                            and a 999 emergency protocol. A judge model scores every conversation.</p>
+                        <div class="metric"><b>62 s → 1.3 s</b><span data-i18n="work.1.m">response time</span></div>
+                        <div class="tech">TypeScript · Next.js · Groq · Prisma · Twilio</div>
                     </a>
                     <a class="work reveal" href="https://picklabel.vercel.app" target="_blank" rel="noopener">
-                        <div class="work-top"><img class="wlogo" src="logos/picklabel.svg" alt="" width="44" height="44"><span class="chip">Robotics · Computer vision</span><span
+                        <div class="work-top"><img class="wlogo" src="logos/picklabel.svg" alt="" width="44"
+                                height="44"><span class="chip" data-i18n="work.2.c">Robotics · Computer vision</span><span
                                 class="go">↗</span></div>
-                        <h3>PickLabel, training labels from robot picks</h3>
-                        <p>Compares the frames before and after a pick, builds a mask with SAM or GrabCut, scores
-                            it and sends it to Roboflow. A prototype with a demo that runs in the browser.</p>
-                        <div class="metric"><b>0.889 mean IoU</b><span>on a 120-pick benchmark, simulated
+                        <h3 data-i18n="work.2.h">PickLabel, training labels from robot picks</h3>
+                        <p data-i18n="work.2.p">Compares the frames before and after a pick, builds a mask with SAM or
+                            GrabCut, scores it and sends it to Roboflow. A prototype with a demo that runs in the
+                            browser.</p>
+                        <div class="metric"><b>0.889 IoU</b><span data-i18n="work.2.m">on a 120-pick benchmark, simulated
                                 removal</span></div>
                         <div class="tech">Python · OpenCV · SAM 2.1 · YOLO11 · ROS 2 · Pyodide</div>
                     </a>
                     <a class="work reveal" href="https://github.com/Waqar53/deepset" target="_blank" rel="noopener">
-                        <div class="work-top"><img class="wlogo" src="logos/autopilot.svg" alt="" width="44" height="44"><span class="chip">Agents · Context engineering</span><span
+                        <div class="work-top"><img class="wlogo" src="logos/autopilot.svg" alt="" width="44"
+                                height="44"><span class="chip" data-i18n="work.3.c">Agents · Context engineering</span><span
                                 class="go">↗</span></div>
                         <h3>Haystack Context Autopilot</h3>
-                        <p>Four custom Haystack components and a multi-agent coordinator that manages what goes
-                            into the context window, with human-in-the-loop breakpoints and MCP export.</p>
-                        <div class="metric"><b>4 components</b><span>plus Hayhooks and MCP export</span></div>
+                        <p data-i18n="work.3.p">Four custom Haystack components that budget, score, compact and trace
+                            the context window, a coordinator with specialist agents, human-in-the-loop breakpoints and
+                            MCP export.</p>
+                        <div class="metric"><b data-i18n="work.3.mb">4 components</b><span data-i18n="work.3.m">live
+                                telemetry over WebSocket</span></div>
                         <div class="tech">Python · Haystack 2 · FastAPI · WebSockets · React</div>
                     </a>
                     <a class="work reveal" href="https://github.com/Waqar53/pra_corep_llm" target="_blank"
                         rel="noopener">
-                        <div class="work-top"><img class="wlogo" src="logos/corep.svg" alt="" width="44" height="44"><span class="chip">Fintech · Regulated RAG</span><span
+                        <div class="work-top"><img class="wlogo" src="logos/corep.svg" alt="" width="44"
+                                height="44"><span class="chip" data-i18n="work.4.c">Fintech · Regulated RAG</span><span
                                 class="go">↗</span></div>
-                        <h3>PRA COREP reporting assistant</h3>
-                        <p>Five LangGraph agents answer bank regulatory-reporting questions from the rulebook.
-                            Validators reject and retry any answer that fails its checks.</p>
-                        <div class="metric"><b>5 agents</b><span>23 unit tests</span></div>
+                        <h3 data-i18n="work.4.h">PRA COREP reporting assistant</h3>
+                        <p data-i18n="work.4.p">Five LangGraph agents turn a plain-English question into a UK bank's
+                            COREP regulatory template, and link every field back to the rulebook paragraph it came
+                            from.</p>
+                        <div class="metric"><b data-i18n="work.4.mb">5 agents</b><span data-i18n="work.4.m">23 unit tests,
+                                full audit trail</span></div>
                         <div class="tech">Python · LangGraph · Gemini · FAISS · Pydantic</div>
                     </a>
                     <div class="work reveal">
-                        <div class="work-top"><img class="wlogo" src="logos/launchfilm.svg" alt="" width="44" height="44"><span class="chip">Client work · Video</span></div>
-                        <h3>Launch film engine</h3>
-                        <p>Give it a URL. Agents study the product, write the script, generate the voice and
-                            render a finished launch film with its own renderer.</p>
-                        <div class="metric"><b>URL in, film out</b><span>used for four product launches</span>
-                        </div>
+                        <div class="work-top"><img class="wlogo" src="logos/launchfilm.svg" alt="" width="44"
+                                height="44"><span class="chip" data-i18n="work.5.c">Client work · Video</span></div>
+                        <h3 data-i18n="feed.lf.title">Launch film engine</h3>
+                        <p data-i18n="work.5.p">Give it a URL. Agents study the product, write the script, generate the
+                            voice and render a finished launch film with their own renderer.</p>
+                        <div class="metric"><b data-i18n="work.5.mb">URL in, film out</b><span data-i18n="work.5.m">used
+                                for four product launches</span></div>
                         <div class="tech">Node.js · Claude on Bedrock · Nova Sonic</div>
                     </div>
                     <div class="work reveal">
-                        <div class="work-top"><img class="wlogo" src="logos/rdlab.svg" alt="" width="44" height="44"><span class="chip">Client work · Research agent</span></div>
-                        <h3>Video-AI R&amp;D lab</h3>
-                        <p>An autonomous research agent that follows the video-AI field every day, checks claims
-                            against evidence, ranks experiments and writes the findings up.</p>
-                        <div class="metric"><b>48 feeds · 32 companies</b><span>tracked continuously</span></div>
+                        <div class="work-top"><img class="wlogo" src="logos/rdlab.svg" alt="" width="44"
+                                height="44"><span class="chip" data-i18n="work.6.c">Client work · Research agent</span>
+                        </div>
+                        <h3 data-i18n="work.6.h">Video-AI R&amp;D lab</h3>
+                        <p data-i18n="work.6.p">An autonomous research agent that follows the video-AI field every day,
+                            checks claims against evidence, ranks experiments and writes up the findings.</p>
+                        <div class="metric"><b data-i18n="work.6.mb">48 feeds · 32 companies</b><span
+                                data-i18n="work.6.m">tracked continuously</span></div>
                         <div class="tech">Python · LLM agents · evidence checking</div>
                     </div>
                     <div class="work reveal">
-                        <div class="work-top"><img class="wlogo" src="logos/shorts.svg" alt="" width="44" height="44"><span class="chip">Automation · Media</span></div>
-                        <h3>Shorts pipeline</h3>
-                        <p>Four agents: one finds clips it has permission to use, one cuts and captions them in
-                            9:16, one publishes, one learns from the view counts. A working prototype.</p>
-                        <div class="metric"><b>4 agents</b><span>scout, editor, publisher, analyst</span></div>
+                        <div class="work-top"><img class="wlogo" src="logos/shorts.svg" alt="" width="44"
+                                height="44"><span class="chip" data-i18n="work.7.c">Automation · Media</span></div>
+                        <h3 data-i18n="work.7.h">Shorts pipeline</h3>
+                        <p data-i18n="work.7.p">Four agents: one finds clips it has permission to use, one cuts and
+                            captions them in 9:16, one publishes, one learns from the view counts. A working prototype.
+                        </p>
+                        <div class="metric"><b data-i18n="work.7.mb">4 agents</b><span data-i18n="work.7.m">scout, editor,
+                                publisher, analyst</span></div>
                         <div class="tech">Python · ffmpeg · faster-whisper · YouTube and Meta APIs</div>
                     </div>
                     <a class="work reveal" href="https://waqar53.github.io/invisible-piano" target="_blank"
                         rel="noopener">
-                        <div class="work-top"><img class="wlogo" src="logos/piano.svg" alt="" width="44" height="44"><span class="chip">Hardware · Vision</span><span class="go">↗</span>
-                        </div>
+                        <div class="work-top"><img class="wlogo" src="logos/piano.svg" alt="" width="44"
+                                height="44"><span class="chip" data-i18n="work.8.c">Hardware · Vision</span><span
+                                class="go">↗</span></div>
                         <h3>Invisible Piano</h3>
-                        <p>Play a piano in the air. Hand tracking and infrared sensors turn finger movement into
-                            notes.</p>
-                        <div class="metric"><b>5 gestures · 10 sensors</b><span>40+ end-to-end tests</span></div>
+                        <p data-i18n="work.8.p">Play a piano in the air. Hand tracking and infrared sensors turn finger
+                            movements into notes.</p>
+                        <div class="metric"><b data-i18n="work.8.mb">5 gestures · 10 sensors</b><span
+                                data-i18n="work.8.m">40+ end-to-end tests</span></div>
                         <div class="tech">Python · OpenCV · MediaPipe · Flask · Arduino</div>
                     </a>
                 </div>
@@ -453,31 +1218,80 @@
         <!-- Open source -->
         <section class="dark" id="opensource">
             <div class="wrap">
-                <p class="eyebrow">Open source</p>
-                <h2>My code runs inside the frameworks<br>other AI engineers build on.</h2>
-                <p class="sub">Five pull requests, reviewed and merged by the maintainers.</p>
+                <p class="eyebrow" data-i18n="oss.eyebrow">Open source</p>
+                <h2 data-i18n="oss.title">My code runs inside the frameworks<br>other AI engineers build on.</h2>
+                <p class="sub" data-i18n="oss.sub">Five pull requests, reviewed and merged by the maintainers of
+                    Haystack and Instructor.</p>
+                <ul class="oss-stats">
+                    <li><b>41k+</b><span data-i18n="oss.c1">GitHub stars</span></li>
+                    <li><b>11M+</b><span data-i18n="oss.c2">downloads a month</span></li>
+                    <li><b>5</b><span data-i18n="oss.c3">pull requests merged</span></li>
+                </ul>
                 <ul class="prs">
                     <li class="reveal"><a href="https://github.com/deepset-ai/haystack/pull/10639" target="_blank"
-                            rel="noopener"><span class="repo">deepset-ai/haystack</span><span class="t">Async agent
-                                errors now carry agent context and resumable snapshots, with four regression
-                                tests</span><span class="st">Merged · v2.26.0</span></a></li>
+                            rel="noopener"><span class="repo">deepset-ai/haystack</span><span class="t"
+                                data-i18n="oss.pr1">Async agent errors now carry the agent's context and a resumable
+                                snapshot, with regression tests</span><span class="st"><span
+                                    data-i18n="tag.merged">Merged</span> · v2.26.0</span></a></li>
                     <li class="reveal"><a href="https://github.com/567-labs/instructor/pull/2072" target="_blank"
-                            rel="noopener"><span class="repo">567-labs/instructor</span><span class="t">Added the
-                                missing GenAI and Responses modes to tool_modes()</span><span class="st">Merged ·
-                                v1.15.0</span></a></li>
+                            rel="noopener"><span class="repo">567-labs/instructor</span><span class="t"
+                                data-i18n="oss.pr2">Added the missing GenAI and Responses modes to tool_modes()</span><span
+                                class="st"><span data-i18n="tag.merged">Merged</span> · v1.15.0</span></a></li>
                     <li class="reveal"><a href="https://github.com/567-labs/instructor/pull/2069" target="_blank"
-                            rel="noopener"><span class="repo">567-labs/instructor</span><span class="t">Removed a
-                                hard-coded persona from JSON mode prompts</span><span class="st">Merged ·
-                                v1.15.0</span></a></li>
+                            rel="noopener"><span class="repo">567-labs/instructor</span><span class="t"
+                                data-i18n="oss.pr3">Removed a hard-coded persona from JSON mode prompts</span><span
+                                class="st"><span data-i18n="tag.merged">Merged</span> · v1.15.0</span></a></li>
                     <li class="reveal"><a href="https://github.com/567-labs/instructor/pull/2068" target="_blank"
-                            rel="noopener"><span class="repo">567-labs/instructor</span><span class="t">New
-                                --full-id flag to show complete batch IDs in the CLI</span><span class="st">Merged ·
-                                v1.15.0</span></a></li>
+                            rel="noopener"><span class="repo">567-labs/instructor</span><span class="t"
+                                data-i18n="oss.pr4">New --full-id flag to show complete batch IDs in the CLI</span><span
+                                class="st"><span data-i18n="tag.merged">Merged</span> · v1.15.0</span></a></li>
                     <li class="reveal"><a href="https://github.com/567-labs/instructor/pull/2030" target="_blank"
-                            rel="noopener"><span class="repo">567-labs/instructor</span><span class="t">Moved dev
-                                dependencies into the correct groups</span><span class="st">Merged ·
-                                v1.15.0</span></a></li>
+                            rel="noopener"><span class="repo">567-labs/instructor</span><span class="t"
+                                data-i18n="oss.pr5">Moved dev dependencies into the correct groups</span><span
+                                class="st"><span data-i18n="tag.merged">Merged</span> · v1.15.0</span></a></li>
                 </ul>
+            </div>
+        </section>
+
+        <!-- Global -->
+        <section class="sec warm" id="global">
+            <div class="wrap split global">
+                <div>
+                    <p class="eyebrow" data-i18n="glob.eyebrow">Remote-first, worldwide</p>
+                    <h2 data-i18n="glob.title">Global by default.</h2>
+                    <p class="body" data-i18n="glob.sub">I work remotely with teams in the United States, the United
+                        Kingdom, Europe and Switzerland. This page even speaks your language.</p>
+                    <ul class="reasons">
+                        <li data-i18n="glob.r1"><b>Your time zone.</b> Calls are booked in your local time, with
+                            written updates between them.</li>
+                        <li data-i18n="glob.r2"><b>Working links, not status meetings.</b> You see progress in
+                            something you can click, from the first week.</li>
+                        <li data-i18n="glob.r3"><b>Production habits.</b> Tests, guardrails and cost tracking from day
+                            one, the way a strong in-house team works.</li>
+                        <li data-i18n="glob.r4"><b>Your stack, your rules.</b> I work inside your repository, cloud and
+                            tools, and private code stays private.</li>
+                    </ul>
+                </div>
+                <div class="clocks" aria-label="Local times">
+                    <div class="clock" data-tz="America/Los_Angeles" data-cc="US"><span class="day"></span><b
+                            class="time">--:--</b><span class="city" data-i18n="city.sf">San Francisco</span><span
+                            class="country">United States</span></div>
+                    <div class="clock" data-tz="America/New_York" data-cc="US"><span class="day"></span><b
+                            class="time">--:--</b><span class="city" data-i18n="city.ny">New York</span><span
+                            class="country">United States</span></div>
+                    <div class="clock" data-tz="Europe/London" data-cc="GB"><span class="day"></span><b
+                            class="time">--:--</b><span class="city" data-i18n="city.ldn">London</span><span
+                            class="country">United Kingdom</span></div>
+                    <div class="clock" data-tz="Europe/Zurich" data-cc="CH"><span class="day"></span><b
+                            class="time">--:--</b><span class="city" data-i18n="city.zrh">Zurich</span><span
+                            class="country">Switzerland</span></div>
+                    <div class="clock" data-tz="Europe/Berlin" data-cc="DE"><span class="day"></span><b
+                            class="time">--:--</b><span class="city" data-i18n="city.ber">Berlin</span><span
+                            class="country">Germany</span></div>
+                    <div class="clock you" data-tz=""><span class="day"></span><b class="time">--:--</b><span
+                            class="city" data-i18n="glob.you">Your time</span><span class="country"
+                            data-i18n="glob.youtz">Book a slot that suits you</span></div>
+                </div>
             </div>
         </section>
 
@@ -485,44 +1299,48 @@
         <section class="sec" id="about">
             <div class="wrap split about">
                 <div>
-                    <p class="eyebrow">About</p>
-                    <h2>Builder first.<br><span class="soft">Student on paper.</span></h2>
-                    <p class="body">I'm Mohd Waqar Azim, a final-year Computer Science (AI and Robotics) student at
-                        VIT Chennai, graduating in 2027. I spend my time shipping: a startup I cofounded, a product
-                        I built myself, client systems, and fixes to the open-source tools I use.</p>
-                    <p class="body">I work the way small teams need: fast, with AI coding tools, and with tests and
-                        guardrails so the result survives real users. I'm based in India and work remotely with
-                        teams in the UK, US, Europe and the Gulf.</p>
+                    <p class="eyebrow" data-i18n="about.eyebrow">About</p>
+                    <h2 data-i18n="about.title">Builder first.<br><span class="soft">Founder mindset, engineer's
+                            habits.</span></h2>
+                    <p class="body" data-i18n="about.b1">I'm Mohd Waqar Azim, an AI engineer. I cofounded Postmochi, built Already, built an outreach engine that has screened 4.1 million companies, and my code runs inside Haystack and Instructor. I work remotely with teams in the US, the UK, Europe and Switzerland.</p>
+                    <p class="body" data-i18n="about.b2">I work the way fast teams need: AI-assisted engineering for
+                        speed, plus tests, guardrails and cost tracking so the result survives real users. I'm in the
+                        final year of a B.Tech in Computer Science (AI and Robotics), graduating in 2027.</p>
                     <div class="stack">
-                        <span>Python</span><span>TypeScript</span><span>LLM agents</span><span>RAG</span><span>MCP</span><span>Haystack</span><span>LangGraph</span><span>Instructor</span><span>FastAPI</span><span>Next.js</span><span>React</span><span>Voice AI</span><span>OpenCV</span><span>PostgreSQL</span><span>Docker</span><span>Claude
+                        <span>Python</span><span>TypeScript</span><span>LLM agents</span><span>RAG</span><span>MCP</span><span>Voice
+                            AI</span><span>Haystack</span><span>LangGraph</span><span>Instructor</span><span>FastAPI</span><span>Next.js</span><span>React</span><span>Cloudflare</span><span>OpenCV</span><span>PostgreSQL</span><span>Docker</span><span>Claude
                             Code</span>
                     </div>
                 </div>
                 <ol class="timeline">
-                    <li class="reveal"><time>2026 to now</time>
-                        <h3>Cofounder, Postmochi</h3>
-                        <p>AI social media manager. Live product, ten networks, raising a pre-seed round.</p>
+                    <li class="reveal"><time data-i18n="tl.now26">2026 to now</time>
+                        <h3 data-i18n="tl.1.h">Cofounder, Postmochi</h3>
+                        <p data-i18n="tl.1.p">Led product development, the AI agents, and the content engine and growth funnel. Live on ten networks, raising a pre-seed round.</p>
                     </li>
-                    <li class="reveal"><time>2026 to now</time>
-                        <h3>Builder, Already</h3>
-                        <p>AI receptionist for small businesses, live at already.org.uk.</p>
+                    <li class="reveal"><time data-i18n="tl.now26">2026 to now</time>
+                        <h3 data-i18n="tl.2.h">Builder, Already</h3>
+                        <p data-i18n="tl.2.p">AI receptionist for small businesses, live at already.org.uk.</p>
+                    </li>
+                    <li class="reveal"><time data-i18n="tl.now26">2026 to now</time>
+                        <h3 data-i18n="tl.7.h">Builder, Outreach Engine</h3>
+                        <p data-i18n="tl.7.p">Multi-layer B2B growth engine: a 256-million-record company database, 4.1M UK companies screened, 6,753 websites built and a built-in CRM.</p>
                     </li>
                     <li class="reveal"><time>2026</time>
-                        <h3>AI engineering, Irame</h3>
-                        <p>Model-call tracing for token cost and cache misses, and reliability fixes for agent
-                            workflows on an AI audit platform.</p>
+                        <h3 data-i18n="tl.3.h">AI engineering, Irame</h3>
+                        <p data-i18n="tl.3.p">Model-call tracing for token cost and cache misses, and reliability fixes
+                            for agent workflows on an AI audit platform.</p>
                     </li>
-                    <li class="reveal"><time>Jan to Feb 2026</time>
-                        <h3>Open-source contributor</h3>
-                        <p>Five merged pull requests across Haystack and Instructor.</p>
+                    <li class="reveal"><time data-i18n="tl.4.t">Jan to Feb 2026</time>
+                        <h3 data-i18n="tl.4.h">Open-source contributor</h3>
+                        <p data-i18n="tl.4.p">Five merged pull requests across Haystack and Instructor.</p>
                     </li>
-                    <li class="reveal"><time>Jun to Jul 2025</time>
-                        <h3>Machine Learning Intern, Sugarbiz (London, remote)</h3>
-                        <p>Trained and evaluated classification models and delivered an end-to-end ML pipeline,
-                            from data preparation to inference.</p>
+                    <li class="reveal"><time data-i18n="tl.5.t">Jun to Jul 2025</time>
+                        <h3 data-i18n="tl.5.h">Machine Learning Intern, Sugarbiz (London, remote)</h3>
+                        <p data-i18n="tl.5.p">Trained and evaluated classification models and delivered an end-to-end
+                            ML pipeline, from data preparation to inference.</p>
                     </li>
-                    <li class="reveal"><time>2023 to 2027</time>
-                        <h3>B.Tech, CSE (AI and Robotics), VIT Chennai</h3>
+                    <li class="reveal"><time data-i18n="tl.6.t">2023 to 2027</time>
+                        <h3 data-i18n="tl.6.h">B.Tech, Computer Science (AI and Robotics), VIT</h3>
                     </li>
                 </ol>
             </div>
@@ -531,21 +1349,21 @@
         <!-- Archive -->
         <section class="sec tight" id="more">
             <div class="wrap">
-                <p class="eyebrow">More builds</p>
-                <h2 class="h-sm">The rest of the workshop.</h2>
+                <p class="eyebrow" data-i18n="more.eyebrow">More builds</p>
+                <h2 class="h-sm" data-i18n="more.title">The rest of the workshop.</h2>
                 <ul class="archive">
-                    <li><a href="https://redparrot-seven.vercel.app" target="_blank" rel="noopener"><b>RedParrot</b><span>Open-source AI interview copilot with live speech recognition</span><i>Electron · Whisper · Groq</i></a></li>
-                    <li><a href="https://intern-naomedical.vercel.app" target="_blank" rel="noopener"><b>MediTranslate</b><span>Doctor and patient translation with voice, transcripts and medical summaries</span><i>Next.js · Whisper</i></a></li>
-                    <li><a href="https://intern-raftlabs.vercel.app" target="_blank" rel="noopener"><b>Nexus AI Directory</b><span>Searchable directory of AI tools across ten categories</span><i>Next.js · Tailwind</i></a></li>
-                    <li><a href="https://github.com/Waqar53/MedExplain-v1" target="_blank" rel="noopener"><b>MedExplain</b><span>Reads lab reports and explains the results in plain language, with safety filters</span><i>Python · FastAPI</i></a></li>
-                    <li><a href="https://github.com/Waqar53/diagnostic-copilot" target="_blank" rel="noopener"><b>Diagnostic Copilot</b><span>Chest X-ray pathology detection built on CheXNet and torchxrayvision</span><i>PyTorch</i></a></li>
-                    <li><a href="https://github.com/Waqar53/SentinelOS" target="_blank" rel="noopener"><b>SentinelOS</b><span>Bug-risk prediction and RAG reports across a codebase</span><i>Python · NetworkX</i></a></li>
-                    <li><a href="https://github.com/Waqar53/customer_intelligence_ai" target="_blank" rel="noopener"><b>Customer Intelligence AI</b><span>Clusters customer feedback and answers questions over it</span><i>FAISS · LangChain</i></a></li>
-                    <li><a href="https://github.com/Waqar53/adClassLLC" target="_blank" rel="noopener"><b>AdClass AI</b><span>Ad performance, ROAS and churn models for agencies</span><i>XGBoost · FastAPI</i></a></li>
-                    <li><a href="https://github.com/Waqar53/QauntXAlgo" target="_blank" rel="noopener"><b>QuantXAlgo</b><span>Strategy IDE, backtesting engine and risk dashboard</span><i>Python · Next.js</i></a></li>
-                    <li><a href="https://github.com/Waqar53/Ops-agent" target="_blank" rel="noopener"><b>OpsAgent</b><span>Stack detection and automated deployments with rollback</span><i>Go · Kubernetes</i></a></li>
-                    <li><a href="https://github.com/Waqar53/NutriScan" target="_blank" rel="noopener"><b>NutriScan</b><span>Photo of a meal in, nutrition breakdown out</span><i>Computer vision</i></a></li>
-                    <li><a href="https://github.com/Waqar53/bugbounty" target="_blank" rel="noopener"><b>Bug Bounty Scanner</b><span>Automated recon and vulnerability checks for web apps you own</span><i>Python</i></a></li>
+                    <li><a href="https://redparrot-seven.vercel.app" target="_blank" rel="noopener"><b>RedParrot</b><span data-i18n="more.1">Open-source AI interview copilot with live speech recognition</span><i>Electron · Whisper · Groq</i></a></li>
+                    <li><a href="https://intern-naomedical.vercel.app" target="_blank" rel="noopener"><b>MediTranslate</b><span data-i18n="more.2">Doctor and patient translation with voice, transcripts and medical summaries</span><i>Next.js · Whisper</i></a></li>
+                    <li><a href="https://intern-raftlabs.vercel.app" target="_blank" rel="noopener"><b>Nexus AI Directory</b><span data-i18n="more.3">Searchable directory of AI tools across ten categories</span><i>Next.js · Tailwind</i></a></li>
+                    <li><a href="https://github.com/Waqar53/MedExplain-v1" target="_blank" rel="noopener"><b>MedExplain</b><span data-i18n="more.4">Reads lab reports and explains the results in plain language, with safety filters</span><i>Python · FastAPI</i></a></li>
+                    <li><a href="https://github.com/Waqar53/diagnostic-copilot" target="_blank" rel="noopener"><b>Diagnostic Copilot</b><span data-i18n="more.5">Chest X-ray pathology detection built on CheXNet and torchxrayvision</span><i>PyTorch</i></a></li>
+                    <li><a href="https://github.com/Waqar53/SentinelOS" target="_blank" rel="noopener"><b>SentinelOS</b><span data-i18n="more.6">Bug-risk prediction and RAG reports across a codebase</span><i>Python · NetworkX</i></a></li>
+                    <li><a href="https://github.com/Waqar53/customer_intelligence_ai" target="_blank" rel="noopener"><b>Customer Intelligence AI</b><span data-i18n="more.7">Clusters customer feedback and answers questions over it</span><i>FAISS · LangChain</i></a></li>
+                    <li><a href="https://github.com/Waqar53/adClassLLC" target="_blank" rel="noopener"><b>AdClass AI</b><span data-i18n="more.8">Ad performance, ROAS and churn models for agencies</span><i>XGBoost · FastAPI</i></a></li>
+                    <li><a href="https://github.com/Waqar53/QauntXAlgo" target="_blank" rel="noopener"><b>QuantXAlgo</b><span data-i18n="more.9">Strategy IDE, backtesting engine and risk dashboard</span><i>Python · Next.js</i></a></li>
+                    <li><a href="https://github.com/Waqar53/Ops-agent" target="_blank" rel="noopener"><b>OpsAgent</b><span data-i18n="more.10">Stack detection and automated deployments with rollback</span><i>Go · Kubernetes</i></a></li>
+                    <li><a href="https://github.com/Waqar53/NutriScan" target="_blank" rel="noopener"><b>NutriScan</b><span data-i18n="more.11">Photo of a meal in, nutrition breakdown out</span><i>Computer vision</i></a></li>
+                    <li><a href="https://github.com/Waqar53/bugbounty" target="_blank" rel="noopener"><b>Bug Bounty Scanner</b><span data-i18n="more.12">Automated recon and vulnerability checks for web apps you own</span><i>Python</i></a></li>
                 </ul>
             </div>
         </section>
@@ -553,22 +1371,23 @@
         <!-- Contact -->
         <section class="cta-wrap" id="contact">
             <div class="cta">
-                <p class="eyebrow">Work with me</p>
-                <h2>Have something to build?<br><span class="soft">Let's get it live.</span></h2>
-                <p>Book a time that suits you, wherever you are. On the call I'll tell you how I'd build it, how
-                    long it takes and what it costs. Open to client projects, partnerships and cofounder conversations.</p>
+                <p class="eyebrow" data-i18n="contact.eyebrow">Work with me</p>
+                <h2 data-i18n="contact.title">Have something to build?<br><span class="soft">Let's get it
+                        live.</span></h2>
+                <p data-i18n="contact.p">Book a time that suits you, wherever you are. On the call I'll tell you how
+                    I'd build it, how long it takes and what it costs. Open to client projects, partnerships and
+                    full-time roles.</p>
                 <div class="hero-cta">
-                    <a class="btn btn-light btn-lg"
-                        href="https://cal.id/mohd" target="_blank" rel="noopener">Book
-                        a call <span class="arr" aria-hidden="true">→</span></a>
+                    <a class="btn btn-light btn-lg" href="https://cal.id/mohd" target="_blank" rel="noopener"><span
+                            data-i18n="cta.book">Book a call</span> <span class="arr" aria-hidden="true">→</span></a>
+                    <a class="btn btn-outline-light btn-lg" href="mailto:waqarworks11@gmail.com?subject=Project%20enquiry"
+                        data-i18n="contact.email">Email me</a>
                     <a class="btn btn-outline-light btn-lg"
-                        href="mailto:waqarworks11@gmail.com?subject=Project%20enquiry">Email me</a>
-                    <a class="btn btn-outline-light btn-lg"
-                        href="https://www.linkedin.com/in/mohd-waqar-azim-07b944281/" target="_blank"
-                        rel="noopener">Message me on LinkedIn</a>
+                        href="https://www.linkedin.com/in/mohd-waqar-azim-07b944281/" target="_blank" rel="noopener"
+                        data-i18n="contact.li">Message me on LinkedIn</a>
                 </div>
                 <button class="copy" id="copy" type="button" data-email="waqarworks11@gmail.com">waqarworks11@gmail.com
-                    <span>Copy</span></button>
+                    <span id="copyLabel">Copy</span></button>
             </div>
         </section>
     </main>
@@ -576,6 +1395,17 @@
     <footer class="foot">
         <div class="wrap foot-in">
             <span>© 2026 Mohd Waqar Azim</span>
+            <nav class="foot-langs" id="footLangs" aria-label="Languages">
+                <a href="?lang=en" hreflang="en" lang="en" data-lang="en">English</a>
+                <a href="?lang=de" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+                <a href="?lang=fr" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+                <a href="?lang=es" hreflang="es" lang="es" data-lang="es">Español</a>
+                <a href="?lang=it" hreflang="it" lang="it" data-lang="it">Italiano</a>
+                <a href="?lang=nl" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a>
+                <a href="?lang=pt" hreflang="pt" lang="pt" data-lang="pt">Português</a>
+                <a href="?lang=pl" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+                <a href="?lang=sv" hreflang="sv" lang="sv" data-lang="sv">Svenska</a>
+            </nav>
             <nav aria-label="Social">
                 <a href="https://github.com/Waqar53" target="_blank" rel="noopener">GitHub</a>
                 <a href="https://www.linkedin.com/in/mohd-waqar-azim-07b944281/" target="_blank"
@@ -586,6 +1416,13 @@
         </div>
     </footer>
 
+    <div class="toast" id="toast" role="status" hidden>
+        <span id="toastMsg"></span>
+        <button type="button" id="toastEn" lang="en">English</button>
+        <button type="button" id="toastX" class="toast-x" aria-label="Close">×</button>
+    </div>
+
+    <script src="i18n.js"></script>
     <script src="script.js"></script>
 </body>
 
